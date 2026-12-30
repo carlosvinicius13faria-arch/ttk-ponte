@@ -8,7 +8,7 @@ const config = await readFile(
   "utf8",
 );
 const url = config.match(/supabaseUrl = "([^"]+)"/)?.[1];
-const key = config.match(/supabasePublishableKey = "([^"]+)"/)?.[1];
+const key = config.match(/supabasePublishableKey\s*=\s*"([^"]+)"/)?.[1];
 const token = process.env.TTK_ACCESS_TOKEN;
 const db = createClient(url, key, {
   auth: { persistSession: false, autoRefreshToken: false },
