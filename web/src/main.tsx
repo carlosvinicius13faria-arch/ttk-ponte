@@ -22,6 +22,7 @@ import {
 import type { Session } from "@supabase/supabase-js";
 import { supabase, readTable, ownerAction, type Row } from "./api";
 import "./style.css";
+import Workspace from "./Workspace";
 
 const pages = [
   ["Visão geral", LayoutDashboard],
@@ -31,6 +32,7 @@ const pages = [
   ["Entregas", Film],
   ["Custos", Wallet],
   ["Performance", BarChart3],
+  ["Workspace", BookOpen],
   ["Vault", BookOpen],
 ] as const;
 const tables = [
@@ -478,24 +480,15 @@ function App() {
               <form
                 onSubmit={async (e) => {
                   e.preventDefault();
-                  const { error } = password
-                    ? await supabase.auth.signInWithPassword({
-                        email,
-                        password,
-                      })
-                    : await supabase.auth.signInWithOtp({
-                        email,
-                        options: {
-                          emailRedirectTo: location.origin + location.pathname,
-                        },
-                      });
-                  if (error) setError(error.message);
-                  else
-                    setNotice(
-                      password
-                        ? "Sessão iniciada."
-                        : "Confira seu e-mail para confirmar o acesso.",
-                    );
+                  const { error } = await supabase.auth.signInWithPassword({
+                    email,
+                    password,
+                  });
+                  if (error) setError("E-mail ou senha inválidos.");
+                  else {
+                    setPassword("");
+                    setNotice("Sessão iniciada.");
+                  }
                 }}
               >
                 <label>
@@ -508,16 +501,17 @@ function App() {
                   />
                 </label>
                 <label>
-                  Senha (se cadastrada)
+                  Senha
                   <input
                     type="password"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    placeholder="Opcional para acesso por link"
+                    required
+                    autoComplete="current-password"
                   />
                 </label>
                 <button className="primary">
-                  {password ? "Entrar" : "Enviar link de acesso"}
+                  Entrar
                   <ArrowUpRight size={15} />
                 </button>
               </form>
@@ -1068,6 +1062,14 @@ function App() {
                     />
                   </Panel>
                 </>
+              )}
+              {page === "Workspace" && (
+                <Workspace
+                  owner={owner}
+                  batches={data.batches}
+                  videos={data.videos}
+                  missions={data.missions}
+                />
               )}
               {page === "Vault" && (
                 <>

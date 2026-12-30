@@ -2,6 +2,7 @@ begin;
 do $$
 declare o uuid:=gen_random_uuid(); e1 uuid:=gen_random_uuid(); e2 uuid:=gen_random_uuid(); b uuid; v uuid; tv uuid; mv uuid; m uuid; s1 uuid; s2 uuid; c jsonb; c2 jsonb; rev int; tok bigint;
 begin
+insert into ttk_private.allowed_accounts(email,role) values ('ttk-owner-test@example.invalid','owner'),('ttk-worker1-test@example.invalid','executor'),('ttk-worker2-test@example.invalid','executor');
 insert into auth.users(id,email) values(o,'ttk-owner-test@example.invalid'),(e1,'ttk-worker1-test@example.invalid'),(e2,'ttk-worker2-test@example.invalid');
 insert into public.ttk_members(user_id,role) values(o,'owner'),(e1,'executor'),(e2,'executor');
 perform set_config('request.jwt.claim.sub',o::text,true);

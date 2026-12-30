@@ -1,0 +1,472 @@
+.workspace-module {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 1fr);
+  min-height: 620px;
+  border: 1px solid #29313e;
+  background: #171d27;
+  border-radius: 13px;
+  overflow: hidden;
+}
+.ws-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding: 16px 12px;
+  background: #141a24;
+  border-right: 1px solid #29313e;
+}
+.ws-side-head,
+.ws-page-toolbar,
+.ws-db-toolbar,
+.ws-cal-head,
+.ws-add-column {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.ws-side-head strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.ws-search {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #303a49;
+  border-radius: 7px;
+  padding: 7px;
+  color: #8f9bad;
+}
+.ws-search input {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  min-width: 0;
+  font-size: 12px;
+}
+.ws-tree {
+  flex: 1;
+  overflow: auto;
+}
+.ws-page-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: #aeb9ca;
+  padding: 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ws-page-item:hover,
+.ws-page-item.active {
+  background: #2b2850;
+  color: #ded6fe;
+}
+.ws-page-item span {
+  font-size: 15px;
+}
+.ws-main {
+  min-width: 0;
+  min-height: 580px;
+  padding: 20px;
+  position: relative;
+}
+.ws-welcome {
+  display: flex;
+  min-height: 500px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  color: #a99cf5;
+  text-align: center;
+}
+.ws-welcome h2 {
+  font-size: 22px;
+  color: #e4e9f0;
+}
+.ws-welcome p {
+  color: #9ca8b9;
+  font-size: 13px;
+}
+.ws-page-toolbar {
+  border-bottom: 1px solid #29313e;
+  padding: 0 0 15px;
+  color: #aeb8c7;
+  font-size: 12px;
+}
+.ws-page-toolbar > span {
+  flex: 1;
+}
+.ws-document {
+  max-width: 1040px;
+  margin: 26px auto 50px;
+}
+.ws-document .ws-page-icon {
+  font-size: 35px;
+  width: 90px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+.ws-document .ws-page-title {
+  font:
+    800 32px Manrope,
+    sans-serif;
+  border: 0;
+  background: transparent;
+  padding: 5px 0 18px;
+  letter-spacing: -1px;
+}
+.ws-relations {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #2d3746;
+  border-radius: 7px;
+}
+.ws-relations summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: #a9b5c7;
+}
+.ws-relations label {
+  margin-top: 10px;
+}
+.ws-block {
+  display: flex;
+  gap: 5px;
+  margin: 5px 0;
+  align-items: flex-start;
+}
+.ws-block-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: #6c7890;
+  padding-top: 8px;
+  opacity: 0.5;
+}
+.ws-block:hover .ws-block-controls {
+  opacity: 1;
+}
+.ws-block-controls .icon {
+  padding: 3px;
+}
+.ws-block-content {
+  min-width: 0;
+  flex: 1;
+}
+.ws-edit-line {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.ws-edit-line > input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #9b89f5;
+  margin-top: 10px;
+}
+.ws-edit-line > b {
+  margin: 11px 0 0;
+  color: #a396e8;
+}
+.ws-edit-line > svg {
+  margin-top: 9px;
+  color: #e9b96c;
+}
+.ws-block textarea {
+  border: 1px solid transparent;
+  background: transparent;
+  min-height: 38px;
+  resize: vertical;
+  line-height: 1.55;
+  font-size: 14px;
+  padding: 8px;
+  overflow-wrap: anywhere;
+}
+.ws-block textarea:hover,
+.ws-block textarea:focus {
+  border-color: #344052;
+  background: #141a23;
+}
+.ws-heading textarea {
+  font:
+    700 22px/1.45 Manrope,
+    sans-serif;
+}
+.ws-quote textarea {
+  border-left: 3px solid #a393ff;
+  border-radius: 0;
+  color: #d7cfff;
+}
+.ws-callout .ws-edit-line {
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: #332d43;
+}
+.ws-code textarea {
+  font-family: Consolas, monospace;
+  background: #111722;
+  border: 1px solid #303b4a;
+}
+.ws-divider hr {
+  border: 0;
+  border-top: 1px solid #354052;
+  margin: 18px 0;
+}
+.ws-image {
+  max-width: 100%;
+  max-height: 350px;
+  display: block;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+.ws-mentions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 3px 4px;
+}
+.ws-mentions button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #342c59;
+  color: #c9bcff;
+  border-radius: 6px;
+  padding: 4px 7px;
+  font-size: 11px;
+}
+.ws-mentions select {
+  width: auto;
+  padding: 5px;
+  font-size: 12px;
+}
+.ws-insert {
+  position: relative;
+  margin: 19px 0 10px 55px;
+}
+.ws-menu {
+  position: absolute;
+  top: 36px;
+  left: 0;
+  z-index: 5;
+  background: #1e2633;
+  border: 1px solid #3a4556;
+  border-radius: 9px;
+  padding: 7px;
+  min-width: 210px;
+  box-shadow: 0 15px 36px #0006;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+}
+.ws-menu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #cbd5e3;
+  padding: 9px;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 12px;
+  border-radius: 5px;
+}
+.ws-menu button:hover {
+  background: #332e53;
+  color: #fff;
+}
+.ws-db {
+  border: 1px solid #343f50;
+  border-radius: 9px;
+  padding: 12px;
+  background: #151b25;
+  margin: 9px 0 14px;
+}
+.ws-db-title {
+  font-weight: 700;
+  background: transparent;
+  border: 0;
+  padding: 4px;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+.ws-tabs {
+  display: flex;
+  gap: 3px;
+}
+.ws-tabs button {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: transparent;
+  color: #aeb8c7;
+  font-size: 12px;
+  padding: 7px;
+  border-radius: 5px;
+}
+.ws-tabs button.active {
+  color: #d4caff;
+  background: #302850;
+}
+.ws-filter {
+  max-width: 240px;
+  margin: 9px 0;
+  font-size: 12px;
+}
+.ws-table td {
+  padding: 4px;
+  min-width: 125px;
+}
+.ws-table td:last-child {
+  min-width: 30px;
+}
+.ws-table input,
+.ws-table select {
+  border: 1px solid transparent;
+  padding: 7px 4px;
+  font-size: 12px;
+  background: transparent;
+  min-width: 105px;
+}
+.ws-table input:hover,
+.ws-table select:hover {
+  border-color: #344052;
+}
+.ws-inline {
+  background: transparent;
+  color: #b1a4fc;
+  font-size: 10px;
+}
+.ws-add-column {
+  justify-content: flex-start;
+  margin-top: 10px;
+}
+.ws-add-column input {
+  width: 180px;
+  font-size: 12px;
+}
+.ws-calendar {
+  padding-top: 8px;
+}
+.ws-cal-head strong {
+  text-transform: capitalize;
+}
+.ws-week,
+.ws-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px;
+}
+.ws-week span {
+  text-align: center;
+  padding: 8px;
+  color: #9ca8ba;
+  font-size: 11px;
+}
+.ws-days > div {
+  min-height: 74px;
+  padding: 5px;
+  background: #202735;
+  border: 1px solid #303849;
+  font-size: 11px;
+}
+.ws-days .muted {
+  opacity: 0.35;
+}
+.ws-calendar-event {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #332d55;
+  color: #c6b9ff;
+  border-radius: 3px;
+  padding: 4px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  margin: 4px 0;
+  font-size: 10px;
+}
+.ws-calendar small {
+  display: block;
+  color: #8b99ad;
+  margin: 10px 0;
+}
+.ws-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr));
+  gap: 10px;
+  overflow: auto;
+}
+.ws-board > div {
+  background: #202735;
+  padding: 8px;
+  border-radius: 7px;
+}
+.ws-board h4 {
+  font-size: 12px;
+  margin: 0 0 9px;
+  color: #bbc6d6;
+}
+.ws-board article {
+  border: 1px solid #364153;
+  border-radius: 7px;
+  background: #161d28;
+  margin-bottom: 8px;
+  padding: 5px;
+}
+.ws-board input,
+.ws-board select {
+  font-size: 12px;
+  padding: 6px;
+  border: 0;
+  background: #161d28;
+}
+@media (max-width: 820px) {
+  .workspace-module {
+    grid-template-columns: 1fr;
+  }
+  .ws-sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #29313e;
+    max-height: 230px;
+  }
+  .ws-main {
+    padding: 11px;
+  }
+  .ws-document {
+    margin: 15px 0;
+  }
+  .ws-page-toolbar {
+    flex-wrap: wrap;
+  }
+  .ws-block-controls {
+    flex-direction: column;
+  }
+  .ws-db-toolbar {
+    flex-wrap: wrap;
+  }
+  .ws-insert {
+    margin-left: 10px;
+  }
+  .ws-days > div {
+    min-height: 45px;
+  }
+  .ws-page-title {
+    font-size: 25px !important;
+  }
+}

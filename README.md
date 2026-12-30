@@ -13,6 +13,6 @@ npm ci
 npm run dev
 ```
 
-Acesse http://localhost:3000. O painel usa o projeto Supabase TTK Ponte. A conta Owner precisa confirmar o primeiro acesso por e-mail. O Owner autoriza executores na tela Operação IA. A autorização é vinculada ao e-mail confirmado; cada sessão de agente utiliza sua própria identidade.
+Acesse http://localhost:3000. O painel usa o projeto Supabase TTK Ponte. O login utiliza e-mail e senha de conta previamente autorizada. O Owner pode autorizar executores na tela Operação IA; o administrador provisiona as identidades e as senhas. Cada sessão utiliza sua própria identidade.
 
 Comandos de integração: [CLI operacional](scripts/operation/README.md). Migrations aplicadas e pendências: [Estado do MVP](vault/01-Metodologia/Estado-MVP-Operacao-IA.md).

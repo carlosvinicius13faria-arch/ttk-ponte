@@ -26,3 +26,5 @@ fonte: git
 - Primeira implementação do MVP: migrations Supabase aplicadas, CLI operacional, painel React e testes de base. Evidências e pendências em [[Estado-MVP-Operacao-IA]].
 
 - Preparada hospedagem GitHub Pages e ampliado o teste de homologação SQL em [[Estado-MVP-Operacao-IA]]. A ativação de Pages e o primeiro login ainda dependem do Owner.
+
+- Workspace colaborativo implementado com páginas, blocos, bases, calendário, quadro e menções. Login restrito a e-mail e senha; dois Owners provisionados e testados. [[Workspace-Colaborativo]].

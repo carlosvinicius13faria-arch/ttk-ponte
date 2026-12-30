@@ -5,6 +5,7 @@ declare
  b uuid; v uuid; tv uuid; mv uuid; m uuid; s1 uuid; s2 uuid; c jsonb; c2 jsonb;
  rev int; tok bigint; ev uuid:=gen_random_uuid(); cost uuid:=gen_random_uuid(); a uuid; publication uuid; file_key text;
 begin
+ insert into ttk_private.allowed_accounts(email,role) values ('qa-owner@example.invalid','owner'),('qa-codex@example.invalid','executor'),('qa-claude@example.invalid','executor');
  insert into auth.users(id,email) values(o,'qa-owner@example.invalid'),(e1,'qa-codex@example.invalid'),(e2,'qa-claude@example.invalid');
  insert into public.ttk_members(user_id,role) values(o,'owner'),(e1,'executor'),(e2,'executor');
  perform set_config('request.jwt.claim.sub',o::text,true);

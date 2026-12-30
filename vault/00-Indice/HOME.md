@@ -33,3 +33,5 @@ Use os templates em 99-Templates. Abra o cofre pelo Obsidian e adicione links ao
 - [[Especificacao-Tecnica-MVP]]
 
 - [[Estado-MVP-Operacao-IA]] registra a primeira implementação e as pendências de homologação.
+
+- [[Workspace-Colaborativo]] reúne páginas e bases vinculadas à operação.

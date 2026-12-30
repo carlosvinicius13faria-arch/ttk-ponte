@@ -33,3 +33,5 @@ Relacionado: [[Decisoes-Operacao-Audiovisual]].
 - Workflow GitHub Actions preparado. Build remoto executado, publicação bloqueada na configuração Pages desativada (404); o acesso atual ao repositório é Write. URL prevista: https://carlosvinicius13faria-arch.github.io/ttk-ponte/.
 - Teste SQL ampliado com rollback: bloqueio de modelo/prompt sem homologação, aprovações por Owner, custo reservado e reconciliado, retry de checkpoint, disputa e retomada, escopo de objeto, entrega e publicação autorizada da versão, métrica. Storage foi representado por metadado sintético, sem transferência de mídia real. Corrigida a visibilidade de referências de lote/modelo para executores.
 - A homologação real continua pendente de primeiro login Owner, executor autorizado e publicação do painel. Nenhum dado de teste foi mantido no projeto.
+
+Workspace: consulte [[Workspace-Colaborativo]] no Vault. Login por e-mail e senha de contas provisionadas; primeiro acesso dos Owners verificado pela API. O painel não oferece cadastro por link.
