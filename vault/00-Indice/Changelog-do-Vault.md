@@ -12,6 +12,7 @@ fonte: git
 
 ## 2026-12-30
 
+- Owner definiu Karinaa, a mulher ilustrada do teste de “cheiro de chuva”, como protagonista fixa da série. O teste seguinte deve ampliar sua presença e animá-la explicando os fatos. O vídeo mestre segue pendente de avaliação.
 - Prompt Mestre atualizado pelo Owner com seis requisitos de acabamento visual: instanciamento, materiais PBR, reflexo planar quando pertinente, brilho emissivo, luz volumétrica e correção de cor. A direção 2D deve ser preservada quando aprovada; o teste de “cheiro de chuva” ainda aguarda avaliação antes de virar vídeo mestre.
 - Lote VD3: dez vídeos novos de 70 s com pt-BR-AntonioNeural, imagens 3D por tema, 13 planos cada, validação técnica e entrega local em `C:/Users/Bruno/Desktop/vd3`. Fontes e evidências estão no [[Mapa-Producoes]]. A publicação ainda depende de decisão do Owner.
 - Estrutura inicial e metodologia instituídas a partir do padrão de organização do Vault Obsidian de referência.
