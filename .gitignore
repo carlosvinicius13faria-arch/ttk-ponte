@@ -1,0 +1,12 @@
+# Configurações locais do Obsidian
+vault/.obsidian/
+# Arquivos temporários e credenciais
+.env
+.env.*
+!.env.example
+# Mídia gerada e caches
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.webm
