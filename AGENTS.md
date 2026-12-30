@@ -33,3 +33,7 @@ Convenções detalhadas: `vault/01-Metodologia/Convencoes-do-Vault.md`.
 - Execute dentro do escopo homologado; mudanças de escopo requerem nova homologação. Respeite orçamento mensal e por lote. Somente o Owner homologa prompts, padrões, propostas de temas/lotes e publicação da versão final.
 - Registre tentativas e erros no histórico da missão e aprendizados reutilizáveis autonomamente no Vault. Proponha mudanças de padrões em notas revisáveis com evidências de origem.
 - Codex e Claude Code recebem prompts preenchidos e homologados no sistema; o painel monitora e formaliza aprovações.
+
+## Integração atual
+
+O contrato inicial está implementado no projeto TTK Ponte. Consulte `vault/01-Metodologia/Estado-MVP-Operacao-IA.md` e `scripts/operation/README.md` para os comandos e limites atuais. A operação começa após login autorizado e homologação do piloto; não use chaves privilegiadas.

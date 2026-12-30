@@ -31,3 +31,5 @@ Use os templates em 99-Templates. Abra o cofre pelo Obsidian e adicione links ao
 
 - [[Decisoes-Operacao-Audiovisual]]
 - [[Especificacao-Tecnica-MVP]]
+
+- [[Estado-MVP-Operacao-IA]] registra a primeira implementação e as pendências de homologação.

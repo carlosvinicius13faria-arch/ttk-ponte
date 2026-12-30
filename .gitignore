@@ -15,3 +15,5 @@ vd3_build/renders/
 vd3_build/assets/
 vd3_build/voice/
 vd3_build/reviews/
+dist/
+supabase/.temp/

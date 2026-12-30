@@ -22,3 +22,5 @@ fonte: git
 
 - Consolidado o grilling e as decisões de operação distribuída em [[Decisoes-Operacao-Audiovisual]].
 - Publicada a proposta de contrato técnico em [[Especificacao-Tecnica-MVP]], considerando o Vault e a Operação IA do GaaS. Implantação e testes permanecem pendentes.
+
+- Primeira implementação do MVP: migrations Supabase aplicadas, CLI operacional, painel React e testes de base. Evidências e pendências em [[Estado-MVP-Operacao-IA]].
