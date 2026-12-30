@@ -26,6 +26,8 @@ Requisitos documentados no [prompt mestre](../../roteiro). A confirmação se re
 ## Padrão visual acrescentado pelo Owner
 
 - Karinaa, personagem original aprovada no teste de “cheiro de chuva”, é a protagonista dos próximos vídeos. Usar [[Karinaa-Identidade-Visual]] e `karinaa_referencia.webp` para manter rosto e roupa consistentes; colocá-la em movimento e em ações que expliquem o contexto, com gestos, olhar e boca sincronizada quando estiver apresentando. Não usar só retrato parado ou a mesma pose repetida.
+- Cada aparição da Karinaa deve ter gesto e movimento próprios, sem reciclar pose, alternar imagens estáticas em ciclo ou cortar rápido demais para fingir animação. Manter ação contínua e legível ao longo da fala; revisar o vídeo inteiro para encontrar repetição perceptível.
+- Planejar gesto, olhar e deslocamento para o fato narrado em cada cena. A personagem e o ambiente precisam mostrar o mesmo objeto, processo ou reação que a voz descreve.
 - Instanciar ativos, materiais e componentes para manter consistência entre cenas.
 - Aplicar materiais PBR com textura e iluminação coerentes, mesmo quando a direção de arte for estilizada.
 - Incluir reflexo planar quando houver superfície reflexiva pertinente à ação.
