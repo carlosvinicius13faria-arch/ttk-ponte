@@ -19,8 +19,9 @@ Para cada ID, seguir `vault/01-Metodologia/Metodologia-de-Trabalho.md`:
 - `roteiros_01_25.md` e `roteiros_26_50.md`: 50 **sinopses curtas** de 60–75 palavras. Ainda não são narrações de 69 s.
 - `roteiros_finais_01_10.md`: dez narrações completas para cerca de 69 s, com 145–155 palavras cada. Os fatos domésticos ainda precisam de conferência editorial antes da publicação.
 - `voice/karinaa_01` a `voice/karinaa_10`: voz pt-BR-AntonioNeural, legendas por palavra e relatórios locais. O gerador de voz usa as narrações completas.
-- `manifesto.json`: dez episódios com voz pronta, quarenta em briefing. **Nenhum MP4 passou pela revisão visual final.**
+- `manifesto.json`: um episódio em prévia incompleta de 50 s, nove com voz pronta, quarenta em briefing. **Nenhum MP4 passou pela revisão visual final.**
 - O primeiro render da locadora reutilizou recortes e poses do vídeo da chuva; foi reprovado e movido para `videotik/Lote Karinaa 50/Rascunhos`. Um segundo render usa cenas completas e imagens inéditas, mas ainda é rascunho porque o enquadramento cortou gestos e o movimento da personagem não atende ao padrão.
+- Uma terceira tentativa, aprovada pelo Owner como direção de movimento, usa cenas animadas com a Karinaa integrada. Os trechos disponíveis formam `videotik/Lote Karinaa 50/Rascunhos/locadora_animada_previa_50s.mp4`, com voz e legendas. São 50 s de **prévia**, não o episódio de 69 s. O serviço de animação passou a exigir assinatura Pro ao solicitar o trecho seguinte; a tentativa bloqueada não teve cobrança. Detalhes em `preview_01.md`.
 - Padrão visual aprovado: `videos-mestre/cheiro-de-chuva-karinaa-v7.mp4`.
 
-Próximo passo: criar animação contextual da Karinaa dentro das cenas, sem recortes reutilizados, e revisar o episódio 01 inteiro antes de chamá-lo de final. O prazo solicitado de 14h locais em 2026-12-30 passou sem dez MP4s aprováveis; não contar roteiros, vozes ou rascunhos como vídeos entregues.
+Próximo passo: completar os 19 s restantes com animação contextual da Karinaa, sincronizar as ações com a narração e revisar o episódio 01 inteiro antes de chamá-lo de final. O prazo solicitado de 14h locais em 2026-12-30 passou sem dez MP4s aprováveis; não contar roteiros, vozes ou prévias como vídeos entregues.

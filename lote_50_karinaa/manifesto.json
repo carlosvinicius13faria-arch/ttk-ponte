@@ -4,12 +4,13 @@
     {
       "id": "karinaa-01",
       "title": "A ida à locadora: a escolha na prateleira e a pressa de devolver a fita",
-      "phase": "voz_pronta",
+      "phase": "previsualizacao_incompleta",
       "synopsis": "roteiros_01_25.md#01",
       "narration": "roteiros_finais_01_10.md",
       "visual": null,
       "voice": "voice/karinaa_01/voz_mix.wav",
       "render": null,
+      "preview": "Rascunhos/locadora_animada_previa_50s.mp4",
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -23,6 +24,7 @@
       "visual": null,
       "voice": "voice/karinaa_02/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -36,6 +38,7 @@
       "visual": null,
       "voice": "voice/karinaa_03/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -49,6 +52,7 @@
       "visual": null,
       "voice": "voice/karinaa_04/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -62,6 +66,7 @@
       "visual": null,
       "voice": "voice/karinaa_05/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -75,6 +80,7 @@
       "visual": null,
       "voice": "voice/karinaa_06/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -88,6 +94,7 @@
       "visual": null,
       "voice": "voice/karinaa_07/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -101,6 +108,7 @@
       "visual": null,
       "voice": "voice/karinaa_08/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -114,6 +122,7 @@
       "visual": null,
       "voice": "voice/karinaa_09/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -127,6 +136,7 @@
       "visual": null,
       "voice": "voice/karinaa_10/voz_mix.wav",
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -140,6 +150,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -153,6 +164,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -166,6 +178,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -179,6 +192,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -192,6 +206,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -205,6 +220,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -218,6 +234,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -231,6 +248,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -244,6 +262,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -257,6 +276,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -270,6 +290,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -283,6 +304,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -296,6 +318,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -309,6 +332,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -322,6 +346,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -335,6 +360,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -348,6 +374,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -361,6 +388,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -374,6 +402,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -387,6 +416,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -400,6 +430,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -413,6 +444,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -426,6 +458,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -439,6 +472,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -452,6 +486,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -465,6 +500,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -478,6 +514,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -491,6 +528,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -504,6 +542,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -517,6 +556,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -530,6 +570,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -543,6 +584,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -556,6 +598,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -569,6 +612,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -582,6 +626,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -595,6 +640,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -608,6 +654,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -621,6 +668,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -634,6 +682,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
@@ -647,6 +696,7 @@
       "visual": null,
       "voice": null,
       "render": null,
+      "preview": null,
       "validation": null,
       "visual_gate": "pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao",
       "publication": "nao_autorizada"
