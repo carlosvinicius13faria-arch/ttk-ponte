@@ -1,0 +1,140 @@
+[
+  {
+    "scene": 1,
+    "start": 0.087,
+    "end": 3.204,
+    "speech": "Caralho, na montanha sua água ferve mais cedo."
+  },
+  {
+    "scene": 2,
+    "start": 3.16,
+    "end": 6.018,
+    "speech": "Só que isso não cozinha mais rápido, mano."
+  },
+  {
+    "scene": 3,
+    "start": 6.018,
+    "end": 9.231,
+    "speech": "Parece contradição, mas a pressão explica tudo."
+  },
+  {
+    "scene": 4,
+    "start": 9.231,
+    "end": 12.005,
+    "speech": "Ao subir, há menos ar pressionando a água."
+  },
+  {
+    "scene": 5,
+    "start": 12.005,
+    "end": 14.832,
+    "speech": "As bolhas conseguem crescer com menos calor."
+  },
+  {
+    "scene": 6,
+    "start": 14.832,
+    "end": 17.45,
+    "speech": "É quando elas sobem que acontece fervura."
+  },
+  {
+    "scene": 7,
+    "start": 17.45,
+    "end": 20.412,
+    "speech": "No nível do mar, costuma ser cem graus."
+  },
+  {
+    "scene": 8,
+    "start": 20.412,
+    "end": 23.332,
+    "speech": "Lá em cima, pode acontecer bem abaixo."
+  },
+  {
+    "scene": 9,
+    "start": 23.475,
+    "end": 27.062,
+    "speech": "Em Yellowstone, fervura ocorre perto de noventa e três."
+  },
+  {
+    "scene": 10,
+    "start": 27.018,
+    "end": 29.866,
+    "speech": "Isso acontece por volta de dois mil metros."
+  },
+  {
+    "scene": 11,
+    "start": 29.866,
+    "end": 32.964,
+    "speech": "Então a panela borbulha, toda convencida."
+  },
+  {
+    "scene": 12,
+    "start": 32.964,
+    "end": 35.655,
+    "speech": "Mas a comida recebe água menos quente."
+  },
+  {
+    "scene": 13,
+    "start": 35.655,
+    "end": 39.222,
+    "speech": "Resultado: o macarrão pode demorar mais, porra."
+  },
+  {
+    "scene": 14,
+    "start": 39.222,
+    "end": 42.58,
+    "speech": "Fervendo não significa sempre a mesma temperatura."
+  },
+  {
+    "scene": 15,
+    "start": 42.58,
+    "end": 45.49,
+    "speech": "Agora inverte a lógica com panela de pressão."
+  },
+  {
+    "scene": 16,
+    "start": 45.49,
+    "end": 48.306,
+    "speech": "Ela segura o vapor lá dentro, fechado."
+  },
+  {
+    "scene": 17,
+    "start": 48.447,
+    "end": 51.303,
+    "speech": "A pressão sobe e dificulta formar bolhas."
+  },
+  {
+    "scene": 18,
+    "start": 51.26,
+    "end": 53.732,
+    "speech": "A água precisa esquentar ainda mais."
+  },
+  {
+    "scene": 19,
+    "start": 53.732,
+    "end": 56.642,
+    "speech": "Aí sim, a comida cozinha mais depressa."
+  },
+  {
+    "scene": 20,
+    "start": 56.642,
+    "end": 60.23,
+    "speech": "A mesma água, dois resultados completamente diferentes."
+  },
+  {
+    "scene": 21,
+    "start": 60.23,
+    "end": 62.869,
+    "speech": "O segredo nunca foi só ver borbulha."
+  },
+  {
+    "scene": 22,
+    "start": 62.869,
+    "end": 65.518,
+    "speech": "Era descobrir quanto o ar estava apertando."
+  },
+  {
+    "scene": 23,
+    "start": 65.518,
+    "end": 68.449,
+    "speech": "Você sabia dessa merda ou achava impossível?"
+  }
+]

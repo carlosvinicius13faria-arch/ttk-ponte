@@ -94,7 +94,26 @@ def write_timings(out: Path, events: list[dict], lines: list[str], tempo: float)
     scale = 1.0 / (10_000_000.0 * tempo)
     words = [event for event in events if event.get("type") == "WordBoundary" and event.get("text", "").strip()]
     if not words:
-        raise RuntimeError("Edge TTS did not provide word boundaries")
+        # Current Edge responses can contain sentence boundaries only. Use those
+        # exact spans and distribute their words within each spoken sentence.
+        for sentence in events:
+            if sentence.get("type") != "SentenceBoundary":
+                continue
+            tokens = re.findall(r"\S+", sentence.get("text", ""))
+            if not tokens:
+                continue
+            weights = [max(1, len(re.findall(r"[\wÀ-ÿ]", token))) for token in tokens]
+            total = sum(weights)
+            offset = int(sentence["offset"])
+            span = int(sentence["duration"])
+            elapsed = 0
+            for token, weight in zip(tokens, weights):
+                start = offset + round(span * elapsed / total)
+                elapsed += weight
+                end = offset + round(span * elapsed / total)
+                words.append({"type": "WordBoundary", "offset": start, "duration": end - start, "text": token})
+    if not words:
+        raise RuntimeError("Edge TTS did not provide speech boundaries")
 
     srt: list[str] = []
     ass: list[str] = [ASS_HEADER]
@@ -147,29 +166,52 @@ async def synthesize(item: dict, target: float, rate: str, pitch: str, force: bo
             return {"slug": slug, "status": "cached", **previous}
         raise RuntimeError(f"{slug}: narration changed; pass --force to regenerate")
 
-    # One Edge request for the entire script preserves natural sentence transitions.
+    # Keep requests short enough for the Edge service; concatenate without inserted silence.
     media_tmp = out / "voz_antonio.tmp.mp3"
     meta_tmp = out / "edge_metadata.tmp.jsonl"
     for stale in (media_tmp, meta_tmp):
         stale.unlink(missing_ok=True)
-    last_error: Exception | None = None
-    for attempt in range(2):
-        try:
-            await asyncio.wait_for(
-                edge_tts.Communicate(item["text"], VOICE, rate=rate, pitch=pitch).save(str(media_tmp), str(meta_tmp)),
-                timeout=180,
-            )
-            if not media_tmp.exists() or media_tmp.stat().st_size == 0:
-                raise RuntimeError("Edge TTS returned no audio")
-            break
-        except Exception as exc:
-            last_error = exc
-            media_tmp.unlink(missing_ok=True)
-            meta_tmp.unlink(missing_ok=True)
-            if attempt == 0:
-                await asyncio.sleep(4)
-    else:
-        raise RuntimeError(f"{slug}: Edge TTS failed after 2 tries: {last_error}")
+    chunks = [item["lines"][start:start + 8] for start in range(0, len(item["lines"]), 8)]
+    chunk_media: list[Path] = []
+    events: list[dict] = []
+    elapsed_ticks = 0
+    for number, lines in enumerate(chunks, 1):
+        part = out / f"antonio_part_{number:02}.mp3"
+        meta = out / f"antonio_part_{number:02}.jsonl"
+        if force:
+            part.unlink(missing_ok=True)
+            meta.unlink(missing_ok=True)
+        if not (part.exists() and part.stat().st_size > 0 and meta.exists()):
+            last_error: Exception | None = None
+            for attempt in range(5):
+                try:
+                    await asyncio.wait_for(
+                        edge_tts.Communicate(" ".join(lines), VOICE, rate=rate, pitch=pitch).save(str(part), str(meta)),
+                        timeout=90,
+                    )
+                    if part.stat().st_size == 0:
+                        raise RuntimeError("Edge TTS returned no audio")
+                    break
+                except Exception as exc:
+                    last_error = exc
+                    part.unlink(missing_ok=True)
+                    meta.unlink(missing_ok=True)
+                    if attempt < 4:
+                        await asyncio.sleep(4 * (attempt + 1))
+            else:
+                raise RuntimeError(f"{slug} part {number}: Edge TTS failed: {last_error}")
+        for line in meta.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                event = json.loads(line)
+                event["offset"] += elapsed_ticks
+                events.append(event)
+        elapsed_ticks += round(duration(part) * 10_000_000)
+        chunk_media.append(part)
+    listing = out / "antonio_parts.txt"
+    listing.write_text("".join(f"file '{part.as_posix()}'\n" for part in chunk_media), encoding="utf-8")
+    run(FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", listing,
+        "-c", "copy", media_tmp)
+    meta_tmp.write_text("".join(json.dumps(event, ensure_ascii=False) + "\n" for event in events), encoding="utf-8")
 
     media = out / "voz_antonio.mp3"
     metadata = out / "edge_metadata.jsonl"
@@ -179,7 +221,6 @@ async def synthesize(item: dict, target: float, rate: str, pitch: str, force: bo
     tempo = raw_seconds / target
     if not 0.8 <= tempo <= 1.25:
         raise RuntimeError(f"{slug}: voice lasts {raw_seconds:.1f}s; revise script length before time-stretching")
-    events = [json.loads(line) for line in metadata.read_text(encoding="utf-8").splitlines() if line.strip()]
     word_count, aligned = write_timings(out, events, item["lines"], tempo)
     (out / "narracao.txt").write_text(item["text"], encoding="utf-8")
     audio_filter = (
@@ -211,7 +252,7 @@ async def main() -> None:
     parser.add_argument("scripts", nargs="*", type=Path, help="JSON files with {items:[{slug, lines:[{speech}]}]}")
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--only", action="append", help="Generate only this slug (repeatable)")
-    parser.add_argument("--rate", default="+25%")
+    parser.add_argument("--rate", default="+4%")
     parser.add_argument("--pitch", default="-2Hz")
     parser.add_argument("--target-voice-sec", type=float, default=68.5)
     parser.add_argument("--force", action="store_true")

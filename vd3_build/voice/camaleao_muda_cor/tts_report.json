@@ -1,0 +1,13 @@
+{
+  "voice": "pt-BR-AntonioNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "source_sha256": "55c56f4077a92a4496b64f9b50665183379a18a0f734e052ea1181736ea03c28",
+  "script_words": 164,
+  "edge_words": 164,
+  "raw_voice_s": 77.856,
+  "target_voice_s": 68.5,
+  "tempo": 1.13658,
+  "output_s": 70.0,
+  "scene_timings_aligned": true
+}

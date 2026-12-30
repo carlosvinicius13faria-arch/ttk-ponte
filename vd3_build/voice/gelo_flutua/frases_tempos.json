@@ -1,0 +1,140 @@
+[
+  {
+    "scene": 1,
+    "start": 0.092,
+    "end": 2.898,
+    "speech": "Porra, por que o gelo flutua no copo?"
+  },
+  {
+    "scene": 2,
+    "start": 2.852,
+    "end": 5.793,
+    "speech": "Você joga o cubo; ele sobe de volta."
+  },
+  {
+    "scene": 3,
+    "start": 5.793,
+    "end": 8.8,
+    "speech": "Parece óbvio, mas é uma baita exceção."
+  },
+  {
+    "scene": 4,
+    "start": 8.8,
+    "end": 11.575,
+    "speech": "A maioria dos sólidos fica mais densa."
+  },
+  {
+    "scene": 5,
+    "start": 11.575,
+    "end": 14.25,
+    "speech": "Água inventou outra regra nessa merda."
+  },
+  {
+    "scene": 6,
+    "start": 14.25,
+    "end": 17.633,
+    "speech": "No líquido, moléculas conseguem ficar próximas."
+  },
+  {
+    "scene": 7,
+    "start": 17.633,
+    "end": 20.795,
+    "speech": "Ao congelar, elas formam uma estrutura aberta."
+  },
+  {
+    "scene": 8,
+    "start": 20.795,
+    "end": 23.935,
+    "speech": "Essa rede cristalina ocupa bem mais espaço."
+  },
+  {
+    "scene": 9,
+    "start": 24.088,
+    "end": 27.469,
+    "speech": "Mesmo peso, mais volume: densidade menor."
+  },
+  {
+    "scene": 10,
+    "start": 27.423,
+    "end": 29.689,
+    "speech": "Por isso o cubo boia no copo."
+  },
+  {
+    "scene": 11,
+    "start": 29.689,
+    "end": 32.288,
+    "speech": "E quase todo ele fica submerso."
+  },
+  {
+    "scene": 12,
+    "start": 32.288,
+    "end": 35.018,
+    "speech": "Agora amplia esse copo até virar lago."
+  },
+  {
+    "scene": 13,
+    "start": 35.018,
+    "end": 38.092,
+    "speech": "No frio, a superfície perde calor primeiro."
+  },
+  {
+    "scene": 14,
+    "start": 38.092,
+    "end": 40.778,
+    "speech": "A água perto de quatro graus afunda."
+  },
+  {
+    "scene": 15,
+    "start": 40.778,
+    "end": 43.365,
+    "speech": "A mais fria fica acima e congela."
+  },
+  {
+    "scene": 16,
+    "start": 43.365,
+    "end": 47.024,
+    "speech": "O gelo permanece flutuando na superfície, cacete."
+  },
+  {
+    "scene": 17,
+    "start": 47.179,
+    "end": 50.074,
+    "speech": "Essa tampa gelada reduz troca de calor."
+  },
+  {
+    "scene": 18,
+    "start": 50.028,
+    "end": 52.957,
+    "speech": "Lá embaixo, ainda pode haver água líquida."
+  },
+  {
+    "scene": 19,
+    "start": 52.957,
+    "end": 56.064,
+    "speech": "Peixes continuam nadando normalmente sob o gelo."
+  },
+  {
+    "scene": 20,
+    "start": 56.064,
+    "end": 59.646,
+    "speech": "Se afundasse, congelamento seria bem diferente."
+  },
+  {
+    "scene": 21,
+    "start": 59.646,
+    "end": 62.653,
+    "speech": "Lagos poderiam perder muito mais água líquida."
+  },
+  {
+    "scene": 22,
+    "start": 62.653,
+    "end": 65.77,
+    "speech": "Então seu drinque revela uma proteção gigante."
+  },
+  {
+    "scene": 23,
+    "start": 65.77,
+    "end": 68.457,
+    "speech": "Vai olhar o próximo cubo de outro jeito?"
+  }
+]
