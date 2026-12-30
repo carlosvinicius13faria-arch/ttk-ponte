@@ -25,6 +25,7 @@ Traços a preservar: rosto oval com sardas discretas; olhos castanhos grandes; s
 - Não repetir poses ou gestos no mesmo vídeo. Uma troca rápida entre imagens ou um ciclo de duas poses não constitui animação da personagem; cada ação deve evoluir continuamente e durar o suficiente para ser entendida.
 - Vincular cada ação à fala daquela cena: Karinaa observa ou indica o fenômeno que está sendo explicado, em vez de gesticular genericamente para a câmera.
 - Ela conduz a maior parte do vídeo e aparece na maioria das cenas; o fenômeno continua visível junto dela.
+- Integrar a personagem no espaço com câmera, sombra, luz, contato e oclusão; a animação de fundo e as transições devem acompanhar sua ação, sem aparência de recorte flutuante.
 - Manter anatomia, mãos, direção do olhar e escala coerentes entre poses e cenas.
 - A presença da personagem não substitui a explicação visual do assunto nem cobre o objeto principal.
 - A referência é uma personagem original gerada para o projeto, não uma pessoa real.
