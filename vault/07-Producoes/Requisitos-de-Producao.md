@@ -23,6 +23,16 @@ Requisitos documentados no [prompt mestre](../../roteiro). A confirmação se re
 | Legendas | Queimadas, sincronizadas, legíveis e revisadas |
 | Publicação | Legenda até 100 caracteres e 3 hashtags |
 
+## Padrão visual acrescentado pelo Owner
+
+- Instanciar ativos, materiais e componentes para manter consistência entre cenas.
+- Aplicar materiais PBR com textura e iluminação coerentes, mesmo quando a direção de arte for estilizada.
+- Incluir reflexo planar quando houver superfície reflexiva pertinente à ação.
+- Usar brilho emissivo e luz volumétrica com fonte e função visuais claras.
+- Fazer correção de cor no MP4 final e revisar a legibilidade em tela de celular.
+- Remover setas, círculos e formas soltas sem função narrativa; não deixar molduras cobrirem o assunto.
+- Em vídeos 2D, aplicar equivalentes visuais em camadas sem trocar a direção de arte por modelagem 3D.
+
 Inspecionar movimento, deformações, repetição, loop ou pergunta final, fatos científicos e integridade do áudio. Usar ferramenta de análise do arquivo exportado para validar resolução, duração, codec, fps e áudio; revisar visualmente cenas e sincronismo. Corrigir apenas os pontos com falha quando possível.
 
 Registrar evidência por vídeo usando [[Template-Producao]].

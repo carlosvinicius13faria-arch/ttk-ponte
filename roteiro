@@ -6,6 +6,15 @@ Você vai produzir vídeos curtos de IA para TikTok no nicho “E se absurdos”
 2.  Narração com 60 a 75 palavras, em frases curtas de 4 a 8 palavras, com ritmo rápido.
 3.  Gancho visual no primeiro 1,5 segundo: uma imagem impactante já em movimento, com a frase “E se...” que causa choque.
 4.  De 14 a 16 cenas de 2 segundos, sem repetir plano. Cada cena com seu prompt de imagem ou vídeo, estilo cinematográfico, vertical 9:16, luz dramática (neon, contraluz, clarões), cores fortes e movimento de câmera (zoom rápido, travelling, câmera tremendo).
+Padrão fixo de acabamento visual para todos os vídeos, inclusive o teste de “cheiro de chuva”:
+- Instanciamento: reutilize de forma consistente modelos, materiais e componentes do mesmo mundo visual, variando enquadramento e ação sem duplicar enfeites aleatórios.
+- Materiais PBR: use materiais fisicamente coerentes nas superfícies renderizadas, com textura, rugosidade e resposta à luz adequadas ao assunto. O resultado pode continuar estilizado; PBR não obriga aparência fotográfica.
+- Reflexo planar: aplique quando houver superfície reflexiva que faça sentido na cena, como água ou chão molhado. Não acrescente espelhos ou reflexos sem motivo.
+- Brilho emissivo: use emissão e bloom controlados em fontes de luz ou detalhes que justifiquem o efeito; preserve a leitura dos elementos e das legendas.
+- Luz volumétrica: use feixes e atmosfera com origem de luz reconhecível e intensidade moderada, criando profundidade sem encobrir a ação.
+- Correção de cor: finalize cada MP4 com uma paleta consistente, contraste e saturação equilibrados, tons de pele ou natureza plausíveis e checagem de legibilidade no celular.
+Regra de composição: cada objeto deve ter função na narrativa e relação espacial clara com o ambiente. Não use setas, círculos, linhas ou formas geométricas soltas para preencher o quadro; não cubra o assunto com molduras ou ornamentos.
+Se a direção de arte for animação 2D, implemente esses seis acabamentos em camadas e sombreamento 2D. Não migre para 3D só para aplicar um efeito técnico; preserve o estilo aprovado pelo Owner.
 5.  Estrutura: gancho, o que acontece primeiro, uma virada surpreendente no meio, o fato mais absurdo no final.
 6.  Legendas grandes, palavra por palavra, no centro da tela, amarelas ou brancas com contorno preto grosso.
 7.  Trilha com batida forte e um som de impacto a cada troca de cena.
