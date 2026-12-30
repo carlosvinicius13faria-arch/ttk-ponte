@@ -12,6 +12,7 @@ fonte: git
 
 ## 2026-12-30
 
+- Owner reforçou que a Karinaa precisa ter mais presença: protagonista na maior parte do tempo de tela e na maioria das cenas, sempre sem esconder o assunto.
 - Owner especificou que os gestos únicos da Karinaa também devem corresponder ao contexto e à narração de cada cena.
 - Feedback do Owner sobre o teste com Karinaa: poses e gestos repetidos, com trocas rápidas de imagens, não atendem ao requisito de animação. Regra adicionada: movimentos únicos e contínuos, sem ciclos de imagens e com duração legível em cada cena. A versão de teste segue pendente de aprovação.
 - Owner definiu Karinaa, a mulher ilustrada do teste de “cheiro de chuva”, como protagonista fixa da série. O teste seguinte deve ampliar sua presença e animá-la explicando os fatos. O vídeo mestre segue pendente de avaliação.
