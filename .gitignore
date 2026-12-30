@@ -10,3 +10,8 @@ node_modules/
 _vendor/
 __pycache__/
 *.pyc
+# Mídia pesada de produção: os roteiros e prompts ficam versionados.
+vd3_build/renders/
+vd3_build/assets/
+vd3_build/voice/
+vd3_build/reviews/

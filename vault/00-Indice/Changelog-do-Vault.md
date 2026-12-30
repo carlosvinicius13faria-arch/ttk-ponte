@@ -12,6 +12,7 @@ fonte: git
 
 ## 2026-12-30
 
+- Lote VD3: dez vídeos novos de 70 s com pt-BR-AntonioNeural, imagens 3D por tema, 13 planos cada, validação técnica e entrega local em `C:/Users/Bruno/Desktop/vd3`. Fontes e evidências estão no [[Mapa-Producoes]]. A publicação ainda depende de decisão do Owner.
 - Estrutura inicial e metodologia instituídas a partir do padrão de organização do Vault Obsidian de referência.
 - Plano de produção e requisitos existentes indexados.
 - Templates de documentação criados. Resultados de produção ainda não registrados.
