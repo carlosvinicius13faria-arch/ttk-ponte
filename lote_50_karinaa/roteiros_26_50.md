@@ -1,6 +1,6 @@
 # Roteiros 26–50 — rascunhos de narração
 
-Cada texto corresponde ao número em `briefs.md`. São rascunhos para voz pt-BR-AntonioNeural; fatos domésticos exigem checagem antes da exportação. Duração-alvo: 30–35 s. Não publicar antes da revisão.
+Cada texto corresponde ao número em `briefs.md`. São sinopses curtas; **não** são narrações finais para os vídeos de 69 s escolhidos pelo Owner. Expandir para aproximadamente 150–170 palavras, checar os fatos domésticos e revisar antes da voz e da exportação. Não publicar antes da revisão.
 
 ## 26 — Pote com cheiro
 
@@ -18,9 +18,9 @@ Sua camiseta era preta e agora parece cinza de saudade? Karinaa coloca duas peç
 
 Karinaa está no fim da página e erra uma letra. No computador, bastava apagar. Na máquina de escrever, vinha a pausa, o corretivo e a tentativa de alinhar tudo outra vez. O som das teclas deixava claro que alguém estava trabalhando sério, mesmo que fosse só uma carta. Se acabasse a folha, começava uma nova batalha. Você lembra do barulho ou do medo de errar perto da margem?
 
-## 30 — Geladeira suando
+## 30 — Geladeira barulhenta
 
-Por que às vezes aparecem gotinhas do lado de fora da geladeira? Karinaa seca a porta e vê a umidade voltar. Quando o ar úmido toca uma superfície suficientemente fria, parte do vapor vira gota líquida. O mesmo princípio embaça espelho e molha o copo gelado. A condição do ambiente e da superfície faz diferença. Não é a geladeira “vazando suor”. A sua já fez isso em dia abafado?
+À noite, a casa fica quieta e a geladeira parece decidir conversar. Karinaa escuta um zumbido, depois silêncio, depois o zumbido de novo. Em muitos aparelhos, o compressor liga e desliga para manter a temperatura; esse ciclo fica mais perceptível quando não há outros sons. Estalos também podem vir de peças mudando de temperatura. Mas barulho novo, alto ou persistente merece conferir o manual. A sua geladeira só faz show depois que todo mundo dorme?
 
 ## 31 — Cartão-postal
 
@@ -82,9 +82,9 @@ Karinaa tenta abrir um pote e a tampa decide humilhar a família. A vedação, o
 
 A campainha tocava e ninguém sabia quem era. Karinaa espiava pela janela, a família diminuía o volume da TV e todo mundo virava investigador. Podia ser visita boa, entrega, vizinho pedindo alguma coisa ou alguém no endereço errado. Sem mensagem avisando antes, abrir a porta era uma pequena surpresa social. Hoje a gente recebe foto da encomenda antes do toque. Quem na sua casa sempre mandava outra pessoa atender?
 
-## 46 — Cheiro de guardado
+## 46 — Maçã escurecendo
 
-A roupa saiu limpa, foi para a gaveta e voltou com cheiro de guardado. Karinaa pega a peça e procura a causa. Guardar tecido ainda úmido ou fechar tudo sem circulação pode manter odores e favorecer mofo. Perfume não substitui descobrir o problema. Às vezes o tecido está seco, mas a gaveta não. Você também já lavou a mesma roupa duas vezes porque ela voltou a cheirar estranho?
+Karinaa corta uma maçã e deixa a fatia sobre a mesa. Quando volta, a parte clara já está marrom. Que porra aconteceu? Ao cortar, células se rompem e substâncias da fruta entram em contato com oxigênio; enzimas ajudam a formar pigmentos escuros. É uma mudança química da superfície, não uma maçã envelhecendo anos em minutos. Outras frutas fazem algo parecido. Você também achava que bastava olhar para ela escurecer?
 
 ## 47 — Programa de sábado
 

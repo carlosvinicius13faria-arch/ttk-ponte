@@ -1,6 +1,6 @@
 # Lote Karinaa — 50 histórias
 
-Estado: pré-produção. Padrão do `roteiro`: 30–35 s, 60–75 palavras, voz pt-BR-AntonioNeural, vertical 9:16, 14–16 cenas, humor informal, Karinaa conduzindo a maioria dos planos. O teste “cheiro de chuva” ainda não foi aprovado como Vídeo Mestre. Nenhum tema abaixo autoriza publicar ou usar música protegida.
+Estado: pré-produção. Para este lote, o Owner escolheu a duração específica de cerca de 69 s, como no Vídeo Mestre aprovado. Cada sinopse de 60–75 palavras precisa ser expandida para narração de aproximadamente 150–170 palavras e cerca de 23 cenas. Voz pt-BR-AntonioNeural, vertical 9:16, humor informal, Karinaa conduzindo a maioria dos planos. Nenhum tema abaixo autoriza publicar ou usar música protegida.
 
 Direção: alternar memórias de casa, rua e escola nos anos 80/90 com curiosidades práticas de cozinha, roupas e organização. Cada episódio abre com uma situação concreta, mostra o objeto ou processo em ação e termina com um detalhe útil ou uma pergunta que provoque lembranças. Karinaa interage com o cenário; seus movimentos e roupa variam com a história sem alterar seu rosto.
 
@@ -17,7 +17,7 @@ Direção: alternar memórias de casa, rua e escola nos anos 80/90 com curiosida
 | 09 | Foto de filme: a espera até a revelação | “A foto podia sair linda ou uma merda.” | Leva rolo genérico ao balcão e abre envelope de fotos. |
 | 10 | Arroz empapado: água e mexidas em excesso | “Como o arroz soltinho virou mingau?” | Observa o cozimento e compara grãos em duas panelas. |
 | 11 | Gravar música no rádio sem o locutor falar | “O dedo ficava armado no REC.” | Espera o começo da música original fictícia e aperta gravar. |
-| 12 | Vidro do copo gelado “suando”: água vem do ar | “O copo suou sem beber nada?” | Mostra a face externa seca virando gotículas. |
+| 12 | Colher de metal esquentando no café: condução de calor | “A colher ferveu junto com o café?” | Compara colher metálica e de madeira fora do líquido quente. |
 | 13 | Antena da TV de tubo e imagem cheia de ruído | “Mexia um centímetro e perdia o programa.” | Ajusta antena genérica e observa a tela estabilizar. |
 | 14 | Panela vibrando: vapor empurra a tampa | “A tampa começou a dançar sozinha.” | Observa vapor escapar por uma panela comum, sem instrução de pressão. |
 | 15 | Mimeógrafo da escola e o cheiro da prova | “A prova vinha com cheiro antes da nota.” | Gira mimeógrafo genérico e distribui folhas úmidas. |
@@ -35,7 +35,7 @@ Direção: alternar memórias de casa, rua e escola nos anos 80/90 com curiosida
 | 27 | Brincadeira de rua até acender o poste | “O relógio da infância era o poste.” | Brinca na rua genérica e corre para casa ao cair da noite. |
 | 28 | Roupa preta que perde a cor aos poucos | “A camiseta era preta. Agora é lembrança.” | Mostra duas peças com desgaste de lavagem e sol. |
 | 29 | Máquina de escrever e corretivo | “Errar uma letra virava obra.” | Datilografa, corrige um caractere e retoma a linha. |
-| 30 | Geladeira com gotinhas na porta: ar úmido e superfície fria | “Por que a geladeira parece suar?” | Abre, fecha e observa condensação no exterior em dia úmido. |
+| 30 | Barulho da geladeira de madrugada: ciclos do compressor | “A geladeira fala quando a casa cala?” | Escuta o motor ligar e desligar sem tratá-lo como diagnóstico de defeito. |
 | 31 | Cartão-postal e a espera da resposta | “A mensagem demorava tanto que virava surpresa.” | Escreve cartão original, posta e espera o carteiro. |
 | 32 | Sabão que faz espuma diferente conforme a água | “O sabão mudou ou foi a água?” | Compara duas bacias, sem concluir dureza da água sem teste. |
 | 33 | Cartucho de videogame alugado no fim de semana | “Três dias para zerar. Boa sorte, porra.” | Pega cartucho genérico, observa relógio e devolve na segunda. |
@@ -51,7 +51,7 @@ Direção: alternar memórias de casa, rua e escola nos anos 80/90 com curiosida
 | 43 | Fila no banco com senha de papel | “Um papelzinho mandava no seu dia.” | Pega senha genérica e observa painel avançar devagar. |
 | 44 | Tampa de pote presa: diferença de temperatura e pressão | “A tampa travou só para te humilhar.” | Mostra a vedação e a mudança de pressão, sem forçar vidro. |
 | 45 | O barulho da campainha que chamava todo mundo | “Tocou a campainha: a casa virou plateia.” | Espia pela janela e abre a porta para visita inesperada. |
-| 46 | Roupa com cheiro de guardado mesmo limpa | “Lavou, guardou, e voltou aquele cheiro?” | Checa tecido seco, circulação e gaveta fechada. |
+| 46 | Maçã cortada que escurece: reação com oxigênio | “A maçã mudou de cor na sua frente?” | Corta uma maçã e compara a fatia exposta ao ar com a recém-cortada. |
 | 47 | Esperar sábado para assistir ao programa favorito | “Perdeu o horário? Só na próxima semana.” | Consulta guia de programação genérico e corre à TV. |
 | 48 | Casca do ovo que trinca no cozimento | “O ovo resolveu abrir antes da hora.” | Observa rachadura e bolhas em animação de cozinha segura. |
 | 49 | Sacola de sacolas na cozinha | “Tinha uma sacola que paria sacolas.” | Puxa uma sacola e encontra dezenas guardadas. |

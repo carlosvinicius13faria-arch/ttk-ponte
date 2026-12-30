@@ -27,7 +27,9 @@ Traços a preservar: rosto oval com sardas discretas; olhos castanhos grandes; s
 - Ela conduz a maior parte do vídeo e aparece na maioria das cenas; o fenômeno continua visível junto dela.
 - Integrar a personagem no espaço com câmera, sombra, luz, contato e oclusão; a animação de fundo e as transições devem acompanhar sua ação, sem aparência de recorte flutuante.
 - Manter anatomia, mãos, direção do olhar e escala coerentes entre poses e cenas.
+- A identidade fixa é o rosto e as características da Karinaa; adaptar a roupa ao assunto e ao ambiente. Não carregar o casaco de chuva para uma locadora seca.
+- Criar imagens e ações inéditas para cada vídeo. Não reutilizar recortes, poses, planos ou imagens entre episódios; a personagem deve fazer parte da cena completa e interagir com os objetos citados pela voz.
 - A presença da personagem não substitui a explicação visual do assunto nem cobre o objeto principal.
 - A referência é uma personagem original gerada para o projeto, não uma pessoa real.
 
-O teste de “cheiro de chuva” ainda aguarda avaliação para se tornar Vídeo Mestre. Esta nota registra a identidade da personagem, que já foi aprovada pelo Owner.
+O teste v7 de “cheiro de chuva” foi aprovado como referência visual da personagem. Isso não aprova automaticamente os episódios novos: cada vídeo passa por revisão de ação, movimento, cenário e coerência com a narração.

@@ -16,12 +16,14 @@ for number in range(1, 51):
     videos.append({
         'id': f'karinaa-{number:02}',
         'title': titles[number],
-        'phase': 'roteiro',
-        'script': f'roteiros_{"01_25" if number <= 25 else "26_50"}.md#{number:02}',
+        'phase': 'voz_pronta' if number <= 10 else 'briefing',
+        'synopsis': f'roteiros_{"01_25" if number <= 25 else "26_50"}.md#{number:02}',
+        'narration': 'roteiros_finais_01_10.md' if number <= 10 else None,
         'visual': None,
-        'voice': None,
+        'voice': f'voice/karinaa_{number:02}/voz_mix.wav' if number <= 10 else None,
         'render': None,
         'validation': None,
+        'visual_gate': 'pendente: cenas ineditas, personagem integrada, acao animada ligada a narracao',
         'publication': 'nao_autorizada',
     })
 (root / 'manifesto.json').write_text(json.dumps({'batch':'karinaa-50','videos':videos},ensure_ascii=False,indent=2),encoding='utf-8')

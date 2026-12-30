@@ -18,7 +18,7 @@ O Owner aprovou o teste v7 como **padrão visual** da Karinaa para o próximo lo
 
 - Duração: 69 s; 720 × 1280; 30 fps; 2070 quadros.
 - Vídeo H.264 e áudio AAC embutido, legendas queimadas.
-- A aprovação refere-se à direção visual, à presença da Karinaa e à integração com o cenário. O novo lote usa a duração de 30–35 s definida no `roteiro`.
+- A aprovação refere-se à direção visual, à presença da Karinaa e à integração com o cenário. O Owner escolheu cerca de 69 s para cada vídeo do novo lote, como nesta referência; essa duração específica prevalece sobre a regra geral do `roteiro`.
 
 ## Regras extraídas do teste
 
@@ -26,4 +26,4 @@ Consultar [[Karinaa-Identidade-Visual]] e [[Requisitos-de-Producao]]. A personag
 
 ## Próximo lote
 
-Os 50 episódios estão em planejamento em `lote_50_karinaa/briefs.md`, com narrações em `roteiros_01_25.md` e `roteiros_26_50.md`. Até a geração e revisão de cada MP4, os episódios permanecem em estado de roteiro.
+Os 50 episódios estão em planejamento em `lote_50_karinaa/briefs.md`, com sinopses curtas em `roteiros_01_25.md` e `roteiros_26_50.md`. Os dez primeiros têm narração completa e voz gravada; nenhum MP4 novo passou pela revisão visual final. O manifesto registra o estágio de cada episódio.

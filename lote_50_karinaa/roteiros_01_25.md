@@ -1,6 +1,6 @@
 # Roteiros 01–25 — rascunhos de narração
 
-Cada texto corresponde ao número em `briefs.md`. São rascunhos para voz pt-BR-AntonioNeural; fatos domésticos exigem checagem antes da exportação. Duração-alvo: 30–35 s. Não publicar antes da revisão.
+Cada texto corresponde ao número em `briefs.md`. São sinopses curtas; **não** são narrações finais para os vídeos de 69 s escolhidos pelo Owner. Expandir para aproximadamente 150–170 palavras, checar os fatos domésticos e revisar antes da voz e da exportação. Não publicar antes da revisão.
 
 ## 01 — Locadora
 
@@ -46,9 +46,9 @@ Queria arroz soltinho e a panela entregou um bloco? Karinaa compara dois cozimen
 
 O dedo ficava pronto no botão REC, esperando a música começar no rádio. Karinaa finalmente aperta, mas o locutor resolve falar bem em cima da introdução. Que sacanagem! A fita guardava não só a canção: guardava o chiado, a voz do apresentador e a pressa de quem gravou. Hoje a gente pula a faixa; naquela época, a falha virava parte da memória. Qual gravação sua ficou assim?
 
-## 12 — Copo que sua
+## 12 — Colher quente
 
-O copo gelado começou a suar, mas a água não atravessou o vidro. Karinaa seca a parte de fora e as gotas voltam. O ar em volta tem vapor de água; ao tocar a superfície fria, parte desse vapor se condensa. É o mesmo processo do espelho embaçado, só que na mesa da cozinha. Se o dia está úmido, o efeito fica ainda mais visível. Você também achava que o copo vazava?
+A colher de metal ficou dentro do café e o cabo esquentou também. Karinaa puxa a mão e pergunta: como o calor viajou até aqui, caralho? O metal conduz energia térmica com facilidade, levando calor da parte mergulhada para a que ficou fora. Uma colher de madeira se comporta de outro jeito, por isso costuma parecer menos quente no cabo. Não é o café escalando a colher: é o calor passando por ela.
 
 ## 13 — Antena da TV
 
