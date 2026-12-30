@@ -1,0 +1,186 @@
+[
+  {
+    "cena": 1,
+    "inicio_s": 0,
+    "fim_s": 3,
+    "estrutura": "gancho",
+    "fala": "Caralho, sabia que a cebola faz teu olho chorar?",
+    "prompt": "Animação 2D editorial vertical 9:16 de onion: caralho, sabia dessa?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 2,
+    "inicio_s": 3,
+    "fim_s": 6,
+    "estrutura": "contexto",
+    "fala": "Sem nem encostar nele, olha que absurdo.",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: sem encostar. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 3,
+    "inicio_s": 6,
+    "fim_s": 9,
+    "estrutura": "contexto",
+    "fala": "Você corta e arrebenta as células dela.",
+    "prompt": "Animação 2D editorial vertical 9:16 de cells: células abertas. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 4,
+    "inicio_s": 9,
+    "fim_s": 12,
+    "estrutura": "contexto",
+    "fala": "Aí começa uma reação química na tábua.",
+    "prompt": "Animação 2D editorial vertical 9:16 de board: reação química. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 5,
+    "inicio_s": 12,
+    "fim_s": 15,
+    "estrutura": "explicação",
+    "fala": "Enzimas guardadas encontram compostos dentro da cebola.",
+    "prompt": "Animação 2D editorial vertical 9:16 de enzyme: enzimas em ação. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 6,
+    "inicio_s": 15,
+    "fim_s": 18,
+    "estrutura": "explicação",
+    "fala": "Essa mistura fabrica uma substância que evapora fácil.",
+    "prompt": "Animação 2D editorial vertical 9:16 de vapor: vai pro ar. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 7,
+    "inicio_s": 18,
+    "fim_s": 21,
+    "estrutura": "explicação",
+    "fala": "O nome é complicado pra caralho.",
+    "prompt": "Animação 2D editorial vertical 9:16 de molecule: nome complicado. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 8,
+    "inicio_s": 21,
+    "fim_s": 24,
+    "estrutura": "explicação",
+    "fala": "Mas o efeito você já conhece bem.",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: você conhece. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 9,
+    "inicio_s": 24,
+    "fim_s": 27,
+    "estrutura": "explicação",
+    "fala": "Ela sobe pelo ar e chega nos olhos.",
+    "prompt": "Animação 2D editorial vertical 9:16 de vapor: até teus olhos. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 10,
+    "inicio_s": 27,
+    "fim_s": 30,
+    "estrutura": "explicação",
+    "fala": "O contato irrita a superfície do olho.",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: irritação. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 11,
+    "inicio_s": 30,
+    "fim_s": 33,
+    "estrutura": "explicação",
+    "fala": "Teu corpo responde soltando lágrimas para lavar aquilo.",
+    "prompt": "Animação 2D editorial vertical 9:16 de tears: defesa do corpo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 12,
+    "inicio_s": 33,
+    "fim_s": 36,
+    "estrutura": "virada",
+    "fala": "Não, você não ficou emocionado com o almoço.",
+    "prompt": "Animação 2D editorial vertical 9:16 de board: não é emoção. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 13,
+    "inicio_s": 36,
+    "fim_s": 39,
+    "estrutura": "virada",
+    "fala": "É uma defesa automática do seu corpo.",
+    "prompt": "Animação 2D editorial vertical 9:16 de tears: defesa automática. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 14,
+    "inicio_s": 39,
+    "fim_s": 42,
+    "estrutura": "virada",
+    "fala": "E aqui entra a virada que ajuda.",
+    "prompt": "Animação 2D editorial vertical 9:16 de fridge: tem um truque. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 15,
+    "inicio_s": 42,
+    "fim_s": 45,
+    "estrutura": "dica",
+    "fala": "Cebola gelada costuma liberar menos desse irritante.",
+    "prompt": "Animação 2D editorial vertical 9:16 de cold: cebola gelada. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 16,
+    "inicio_s": 45,
+    "fim_s": 48,
+    "estrutura": "dica",
+    "fala": "O frio desacelera a reação química no corte.",
+    "prompt": "Animação 2D editorial vertical 9:16 de snow: reação mais lenta. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 17,
+    "inicio_s": 48,
+    "fim_s": 51,
+    "estrutura": "dica",
+    "fala": "Uma faca afiada também faz diferença.",
+    "prompt": "Animação 2D editorial vertical 9:16 de knife: faca afiada. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 18,
+    "inicio_s": 51,
+    "fim_s": 54,
+    "estrutura": "dica",
+    "fala": "Ela rompe menos células que uma lâmina cega.",
+    "prompt": "Animação 2D editorial vertical 9:16 de cells: menos células. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 19,
+    "inicio_s": 54,
+    "fim_s": 57,
+    "estrutura": "dica",
+    "fala": "Então menos partículas irritantes podem alcançar teu olho.",
+    "prompt": "Animação 2D editorial vertical 9:16 de compare: menos irritante. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 20,
+    "inicio_s": 57,
+    "fim_s": 60,
+    "estrutura": "cuidado",
+    "fala": "Dá pra reduzir essa merda, sem prometer milagre.",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: menos, não zero. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 21,
+    "inicio_s": 60,
+    "fim_s": 63,
+    "estrutura": "cuidado",
+    "fala": "Porque zerar as lágrimas é outra história.",
+    "prompt": "Animação 2D editorial vertical 9:16 de tears: não tem milagre. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 22,
+    "inicio_s": 63,
+    "fim_s": 66,
+    "estrutura": "fecho",
+    "fala": "A cozinha vira um laboratório em segundos.",
+    "prompt": "Animação 2D editorial vertical 9:16 de lab: laboratório. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 23,
+    "inicio_s": 66,
+    "fim_s": 69,
+    "estrutura": "fecho",
+    "fala": "Qual truque funciona de verdade na tua casa?",
+    "prompt": "Animação 2D editorial vertical 9:16 de question: qual truque?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  }
+]

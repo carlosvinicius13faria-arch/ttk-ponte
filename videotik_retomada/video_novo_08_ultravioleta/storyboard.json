@@ -1,0 +1,186 @@
+[
+  {
+    "cena": 1,
+    "inicio_s": 0,
+    "fim_s": 3,
+    "estrutura": "gancho",
+    "fala": "Caralho! E se seus olhos vissem ultravioleta?",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: visão ultravioleta. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 2,
+    "inicio_s": 3,
+    "fim_s": 6,
+    "estrutura": "contexto",
+    "fala": "Você olharia flores: que porra é essa?",
+    "prompt": "Animação 2D editorial vertical 9:16 de flower: flores diferentes. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 3,
+    "inicio_s": 6,
+    "fim_s": 9,
+    "estrutura": "explicação",
+    "fala": "Muitas exibem padrões invisíveis para nós.",
+    "prompt": "Animação 2D editorial vertical 9:16 de flower: padrões ocultos. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 4,
+    "inicio_s": 9,
+    "fim_s": 12,
+    "estrutura": "explicação",
+    "fala": "Abelhas enxergam parte dessa luz refletida.",
+    "prompt": "Animação 2D editorial vertical 9:16 de bee: abelhas veem. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 5,
+    "inicio_s": 12,
+    "fim_s": 15,
+    "estrutura": "explicação",
+    "fala": "Os desenhos podem apontar caminhos até néctar.",
+    "prompt": "Animação 2D editorial vertical 9:16 de nectar: caminho ao néctar. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 6,
+    "inicio_s": 15,
+    "fim_s": 18,
+    "estrutura": "virada",
+    "fala": "Só que isso não seria filtro colorido gratuito.",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: tem um custo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 7,
+    "inicio_s": 18,
+    "fim_s": 21,
+    "estrutura": "explicação",
+    "fala": "Ultravioleta tem comprimento de onda menor que visível.",
+    "prompt": "Animação 2D editorial vertical 9:16 de light: outra luz. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 8,
+    "inicio_s": 21,
+    "fim_s": 24,
+    "estrutura": "explicação",
+    "fala": "Nosso cristalino normalmente bloqueia grande parte dela.",
+    "prompt": "Animação 2D editorial vertical 9:16 de lens: cristalino bloqueia. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 9,
+    "inicio_s": 24,
+    "fim_s": 27,
+    "estrutura": "explicação",
+    "fala": "Ele ajuda a proteger o interior dos olhos.",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: proteção. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 10,
+    "inicio_s": 27,
+    "fim_s": 30,
+    "estrutura": "hipótese",
+    "fala": "Para enxergar UV, seu sistema visual mudaria.",
+    "prompt": "Animação 2D editorial vertical 9:16 de vision: visão diferente. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 11,
+    "inicio_s": 30,
+    "fim_s": 33,
+    "estrutura": "hipótese",
+    "fala": "Precisaria deixar essa luz chegar à retina.",
+    "prompt": "Animação 2D editorial vertical 9:16 de retina: até a retina. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 12,
+    "inicio_s": 33,
+    "fim_s": 36,
+    "estrutura": "hipótese",
+    "fala": "E interpretar o sinal com receptores adequados.",
+    "prompt": "Animação 2D editorial vertical 9:16 de receptors: interpretar. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 13,
+    "inicio_s": 36,
+    "fim_s": 39,
+    "estrutura": "humor",
+    "fala": "Não bastaria desbloquear opção no cérebro, cacete.",
+    "prompt": "Animação 2D editorial vertical 9:16 de brain: não é configuração. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 14,
+    "inicio_s": 39,
+    "fim_s": 42,
+    "estrutura": "cuidado",
+    "fala": "Mais UV entrando exigiria proteção extra.",
+    "prompt": "Animação 2D editorial vertical 9:16 de glasses: proteção extra. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 15,
+    "inicio_s": 42,
+    "fim_s": 45,
+    "estrutura": "cuidado",
+    "fala": "Exposição excessiva pode prejudicar os olhos.",
+    "prompt": "Animação 2D editorial vertical 9:16 de eye: cuidado. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 16,
+    "inicio_s": 45,
+    "fim_s": 48,
+    "estrutura": "cuidado",
+    "fala": "E sua pele continuaria vulnerável ao Sol.",
+    "prompt": "Animação 2D editorial vertical 9:16 de sun: pele vulnerável. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 17,
+    "inicio_s": 48,
+    "fim_s": 51,
+    "estrutura": "virada",
+    "fala": "Ver o perigo não torna você imune.",
+    "prompt": "Animação 2D editorial vertical 9:16 de sun: não dá imunidade. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 18,
+    "inicio_s": 51,
+    "fim_s": 54,
+    "estrutura": "humor",
+    "fala": "Que superpoder de merda sem óculos, hein?",
+    "prompt": "Animação 2D editorial vertical 9:16 de glasses: cadê os óculos?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 19,
+    "inicio_s": 54,
+    "fim_s": 57,
+    "estrutura": "fecho",
+    "fala": "Por outro lado, plantas ganhariam desenhos surpreendentes.",
+    "prompt": "Animação 2D editorial vertical 9:16 de flower: desenhos. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 20,
+    "inicio_s": 57,
+    "fim_s": 60,
+    "estrutura": "fecho",
+    "fala": "Objetos comuns talvez parecessem bem diferentes.",
+    "prompt": "Animação 2D editorial vertical 9:16 de objects: outro mundo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 21,
+    "inicio_s": 60,
+    "fim_s": 63,
+    "estrutura": "cuidado",
+    "fala": "Mas depende das frequências que você enxergaria.",
+    "prompt": "Animação 2D editorial vertical 9:16 de spectrum: depende. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 22,
+    "inicio_s": 63,
+    "fim_s": 66,
+    "estrutura": "fecho",
+    "fala": "Ciência não promete mundo neon em cada canto.",
+    "prompt": "Animação 2D editorial vertical 9:16 de city: sem neon mágico. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 23,
+    "inicio_s": 66,
+    "fim_s": 69,
+    "estrutura": "fecho",
+    "fala": "Você toparia essa visão ou prefere a atual?",
+    "prompt": "Animação 2D editorial vertical 9:16 de question: toparia?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  }
+]

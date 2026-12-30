@@ -1,0 +1,186 @@
+[
+  {
+    "cena": 1,
+    "inicio_s": 0,
+    "fim_s": 3,
+    "estrutura": "gancho",
+    "fala": "Caralho! E se todos os raios sumissem?",
+    "prompt": "Animação 2D editorial vertical 9:16 de storm: sem raios. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 2,
+    "inicio_s": 3,
+    "fim_s": 6,
+    "estrutura": "contexto",
+    "fala": "Primeiro: menos susto na janela, porra.",
+    "prompt": "Animação 2D editorial vertical 9:16 de window: menos susto. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 3,
+    "inicio_s": 6,
+    "fim_s": 9,
+    "estrutura": "cuidado",
+    "fala": "Nuvens ainda poderiam trazer vento e chuva.",
+    "prompt": "Animação 2D editorial vertical 9:16 de cloud: chuva continua. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 4,
+    "inicio_s": 9,
+    "fim_s": 12,
+    "estrutura": "cuidado",
+    "fala": "A ausência de raio não cancela nuvens.",
+    "prompt": "Animação 2D editorial vertical 9:16 de cloud: não cancela nuvens. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 5,
+    "inicio_s": 12,
+    "fim_s": 15,
+    "estrutura": "explicação",
+    "fala": "Também haveria menos incêndios iniciados por descargas.",
+    "prompt": "Animação 2D editorial vertical 9:16 de fire: menos incêndios. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 6,
+    "inicio_s": 15,
+    "fim_s": 18,
+    "estrutura": "explicação",
+    "fala": "E menos acidentes elétricos durante tempestades.",
+    "prompt": "Animação 2D editorial vertical 9:16 de storm: menos acidentes. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 7,
+    "inicio_s": 18,
+    "fim_s": 21,
+    "estrutura": "virada",
+    "fala": "Parece um negócio bom pra cacete.",
+    "prompt": "Animação 2D editorial vertical 9:16 de sky: parece bom. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 8,
+    "inicio_s": 21,
+    "fim_s": 24,
+    "estrutura": "explicação",
+    "fala": "Só que raios participam da química atmosférica.",
+    "prompt": "Animação 2D editorial vertical 9:16 de atmosphere: química do ar. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 9,
+    "inicio_s": 24,
+    "fim_s": 27,
+    "estrutura": "explicação",
+    "fala": "A descarga quebra moléculas de nitrogênio atmosférico.",
+    "prompt": "Animação 2D editorial vertical 9:16 de nitrogen: nitrogênio. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 10,
+    "inicio_s": 27,
+    "fim_s": 30,
+    "estrutura": "explicação",
+    "fala": "Parte vira compostos que chegam ao solo.",
+    "prompt": "Animação 2D editorial vertical 9:16 de soil: até o solo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 11,
+    "inicio_s": 30,
+    "fim_s": 33,
+    "estrutura": "explicação",
+    "fala": "A chuva ajuda a carregar esses compostos.",
+    "prompt": "Animação 2D editorial vertical 9:16 de rain: chuva carrega. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 12,
+    "inicio_s": 33,
+    "fim_s": 36,
+    "estrutura": "explicação",
+    "fala": "Plantas aproveitam algumas formas desse nitrogênio.",
+    "prompt": "Animação 2D editorial vertical 9:16 de plant: nutrientes. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 13,
+    "inicio_s": 36,
+    "fim_s": 39,
+    "estrutura": "cuidado",
+    "fala": "Mas calma: isso não alimenta tudo sozinho.",
+    "prompt": "Animação 2D editorial vertical 9:16 de plant: não é tudo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 14,
+    "inicio_s": 39,
+    "fim_s": 42,
+    "estrutura": "explicação",
+    "fala": "Bactérias também fazem grande parte desse serviço.",
+    "prompt": "Animação 2D editorial vertical 9:16 de bacteria: bactérias. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 15,
+    "inicio_s": 42,
+    "fim_s": 45,
+    "estrutura": "explicação",
+    "fala": "E agricultura usa outras fontes de nitrogênio.",
+    "prompt": "Animação 2D editorial vertical 9:16 de farm: outras fontes. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 16,
+    "inicio_s": 45,
+    "fim_s": 48,
+    "estrutura": "cuidado",
+    "fala": "Logo, plantas não morreriam no dia seguinte.",
+    "prompt": "Animação 2D editorial vertical 9:16 de plant: não é imediato. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 17,
+    "inicio_s": 48,
+    "fim_s": 51,
+    "estrutura": "cuidado",
+    "fala": "O efeito dependeria de lugar e tempo.",
+    "prompt": "Animação 2D editorial vertical 9:16 de map: depende. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 18,
+    "inicio_s": 51,
+    "fim_s": 54,
+    "estrutura": "explicação",
+    "fala": "Além disso, raios ajudam a observar tempestades.",
+    "prompt": "Animação 2D editorial vertical 9:16 de storm: observar. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 19,
+    "inicio_s": 54,
+    "fim_s": 57,
+    "estrutura": "humor",
+    "fala": "Sem eles, o céu ficaria menos dramático.",
+    "prompt": "Animação 2D editorial vertical 9:16 de sky: céu sem flash. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 20,
+    "inicio_s": 57,
+    "fim_s": 60,
+    "estrutura": "humor",
+    "fala": "E eu perderia meu susto favorito, merda.",
+    "prompt": "Animação 2D editorial vertical 9:16 de window: sem susto. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 21,
+    "inicio_s": 60,
+    "fim_s": 63,
+    "estrutura": "fecho",
+    "fala": "O cenário parece simples até olhar ecossistemas.",
+    "prompt": "Animação 2D editorial vertical 9:16 de forest: olha o todo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 22,
+    "inicio_s": 63,
+    "fim_s": 66,
+    "estrutura": "fecho",
+    "fala": "Menos perigo imediato, mas mudanças químicas possíveis.",
+    "prompt": "Animação 2D editorial vertical 9:16 de atmosphere: troca complexa. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 23,
+    "inicio_s": 66,
+    "fim_s": 69,
+    "estrutura": "fecho",
+    "fala": "Você desligaria os raios ou deixaria acontecer?",
+    "prompt": "Animação 2D editorial vertical 9:16 de question: desligaria?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  }
+]

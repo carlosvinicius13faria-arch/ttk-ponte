@@ -1,0 +1,186 @@
+[
+  {
+    "cena": 1,
+    "inicio_s": 0,
+    "fim_s": 3,
+    "estrutura": "gancho",
+    "fala": "Caralho! E se você respirasse debaixo d'água?",
+    "prompt": "Animação 2D editorial vertical 9:16 de ocean: respirar na água. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 2,
+    "inicio_s": 3,
+    "fim_s": 6,
+    "estrutura": "contexto",
+    "fala": "Você pula no mar achando que virou peixe.",
+    "prompt": "Animação 2D editorial vertical 9:16 de dive: virei peixe?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 3,
+    "inicio_s": 6,
+    "fim_s": 9,
+    "estrutura": "virada",
+    "fala": "Mas teus pulmões não fazem esse serviço, porra.",
+    "prompt": "Animação 2D editorial vertical 9:16 de lungs: pulmões não. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 4,
+    "inicio_s": 9,
+    "fim_s": 12,
+    "estrutura": "explicação",
+    "fala": "Peixes usam brânquias para captar oxigênio dissolvido.",
+    "prompt": "Animação 2D editorial vertical 9:16 de gills: brânquias. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 5,
+    "inicio_s": 12,
+    "fim_s": 15,
+    "estrutura": "explicação",
+    "fala": "Esse oxigênio está na água, separado dela.",
+    "prompt": "Animação 2D editorial vertical 9:16 de oxygen: oxigênio dissolvido. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 6,
+    "inicio_s": 15,
+    "fim_s": 18,
+    "estrutura": "explicação",
+    "fala": "Respirar água exigiria um órgão completamente diferente.",
+    "prompt": "Animação 2D editorial vertical 9:16 de gills: outro órgão. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 7,
+    "inicio_s": 18,
+    "fim_s": 21,
+    "estrutura": "hipótese",
+    "fala": "Vamos fingir que você ganhou brânquias.",
+    "prompt": "Animação 2D editorial vertical 9:16 de gills: ganhou brânquias. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 8,
+    "inicio_s": 21,
+    "fim_s": 24,
+    "estrutura": "humor",
+    "fala": "Aí sim, a praia vira teu quintal.",
+    "prompt": "Animação 2D editorial vertical 9:16 de reef: novo quintal. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 9,
+    "inicio_s": 24,
+    "fim_s": 27,
+    "estrutura": "virada",
+    "fala": "Só que nadar fundo traz outro problema.",
+    "prompt": "Animação 2D editorial vertical 9:16 de deep: tem mais. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 10,
+    "inicio_s": 27,
+    "fim_s": 30,
+    "estrutura": "explicação",
+    "fala": "A pressão aumenta conforme você desce.",
+    "prompt": "Animação 2D editorial vertical 9:16 de pressure: pressão aumenta. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 11,
+    "inicio_s": 30,
+    "fim_s": 33,
+    "estrutura": "explicação",
+    "fala": "Teus ouvidos sentiriam isso primeiro, cacete.",
+    "prompt": "Animação 2D editorial vertical 9:16 de ears: ouvidos. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 12,
+    "inicio_s": 33,
+    "fim_s": 36,
+    "estrutura": "explicação",
+    "fala": "Mais fundo, o corpo enfrenta pressões maiores.",
+    "prompt": "Animação 2D editorial vertical 9:16 de deep: cada vez maior. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 13,
+    "inicio_s": 36,
+    "fim_s": 39,
+    "estrutura": "cuidado",
+    "fala": "Brânquias não resolveriam frio nem correntes.",
+    "prompt": "Animação 2D editorial vertical 9:16 de current: outros riscos. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 14,
+    "inicio_s": 39,
+    "fim_s": 42,
+    "estrutura": "cuidado",
+    "fala": "E água salgada não vira bebida automaticamente.",
+    "prompt": "Animação 2D editorial vertical 9:16 de salt: não é bebida. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 15,
+    "inicio_s": 42,
+    "fim_s": 45,
+    "estrutura": "explicação",
+    "fala": "Seu corpo ainda precisaria de água potável.",
+    "prompt": "Animação 2D editorial vertical 9:16 de fresh: água potável. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 16,
+    "inicio_s": 45,
+    "fim_s": 48,
+    "estrutura": "humor",
+    "fala": "Também seria difícil conversar com os amigos.",
+    "prompt": "Animação 2D editorial vertical 9:16 de talk: conversar?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 17,
+    "inicio_s": 48,
+    "fim_s": 51,
+    "estrutura": "explicação",
+    "fala": "O som viaja diferente dentro da água.",
+    "prompt": "Animação 2D editorial vertical 9:16 de sound: som diferente. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 18,
+    "inicio_s": 51,
+    "fim_s": 54,
+    "estrutura": "explicação",
+    "fala": "E a luz diminui com profundidade.",
+    "prompt": "Animação 2D editorial vertical 9:16 de light: menos luz. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 19,
+    "inicio_s": 54,
+    "fim_s": 57,
+    "estrutura": "virada",
+    "fala": "No escuro, ver ficaria complicado pra caralho.",
+    "prompt": "Animação 2D editorial vertical 9:16 de dark: escuridão. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 20,
+    "inicio_s": 57,
+    "fim_s": 60,
+    "estrutura": "fecho",
+    "fala": "Então respirar seria só a primeira etapa.",
+    "prompt": "Animação 2D editorial vertical 9:16 de gills: só o começo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 21,
+    "inicio_s": 60,
+    "fim_s": 63,
+    "estrutura": "fecho",
+    "fala": "Vida marinha exige várias adaptações juntas.",
+    "prompt": "Animação 2D editorial vertical 9:16 de reef: várias adaptações. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 22,
+    "inicio_s": 63,
+    "fim_s": 66,
+    "estrutura": "fecho",
+    "fala": "Você seria mergulhador estranho, não tubarão.",
+    "prompt": "Animação 2D editorial vertical 9:16 de shark: não é tubarão. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 23,
+    "inicio_s": 66,
+    "fim_s": 69,
+    "estrutura": "fecho",
+    "fala": "Mergulharia mesmo ou voltaria correndo pra areia?",
+    "prompt": "Animação 2D editorial vertical 9:16 de question: mergulharia?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  }
+]

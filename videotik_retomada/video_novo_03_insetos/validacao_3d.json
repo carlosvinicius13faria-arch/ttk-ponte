@@ -1,0 +1,26 @@
+{
+  "duration_s": 69.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "frames": 2070,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "images": 12,
+  "shots": 12,
+  "shot_frames": [
+    195,
+    158,
+    165,
+    192,
+    161,
+    140,
+    189,
+    184,
+    170,
+    180,
+    192,
+    144
+  ],
+  "silences_over_250ms": 0
+}

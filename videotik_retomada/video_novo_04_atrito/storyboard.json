@@ -1,0 +1,186 @@
+[
+  {
+    "cena": 1,
+    "inicio_s": 0,
+    "fim_s": 3,
+    "estrutura": "gancho",
+    "fala": "Caralho! E se o atrito sumisse por um minuto?",
+    "prompt": "Animação 2D editorial vertical 9:16 de slide: sumiu o atrito. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 2,
+    "inicio_s": 3,
+    "fim_s": 6,
+    "estrutura": "contexto",
+    "fala": "Você dá um passo e o pé desliza.",
+    "prompt": "Animação 2D editorial vertical 9:16 de slide: pé escorrega. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 3,
+    "inicio_s": 6,
+    "fim_s": 9,
+    "estrutura": "contexto",
+    "fala": "Parece pista de gelo, só que pior, porra.",
+    "prompt": "Animação 2D editorial vertical 9:16 de ice: pior que gelo. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 4,
+    "inicio_s": 9,
+    "fim_s": 12,
+    "estrutura": "explicação",
+    "fala": "Atrito aparece quando superfícies encostadas resistem ao deslizamento.",
+    "prompt": "Animação 2D editorial vertical 9:16 de surface: atrito. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 5,
+    "inicio_s": 12,
+    "fim_s": 15,
+    "estrutura": "explicação",
+    "fala": "Ele ajuda teu tênis a agarrar o chão.",
+    "prompt": "Animação 2D editorial vertical 9:16 de shoe: pé no chão. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 6,
+    "inicio_s": 15,
+    "fim_s": 18,
+    "estrutura": "virada",
+    "fala": "Sem isso, andar vira uma coreografia de merda.",
+    "prompt": "Animação 2D editorial vertical 9:16 de slide: não dá pra andar. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 7,
+    "inicio_s": 18,
+    "fim_s": 21,
+    "estrutura": "explicação",
+    "fala": "Você empurra o chão, mas escorrega para trás.",
+    "prompt": "Animação 2D editorial vertical 9:16 de slide: escorrega. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 8,
+    "inicio_s": 21,
+    "fim_s": 24,
+    "estrutura": "explicação",
+    "fala": "Carros teriam dificuldade para arrancar e frear.",
+    "prompt": "Animação 2D editorial vertical 9:16 de car: sem freio. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 9,
+    "inicio_s": 24,
+    "fim_s": 27,
+    "estrutura": "explicação",
+    "fala": "O pneu precisa agarrar o asfalto.",
+    "prompt": "Animação 2D editorial vertical 9:16 de tire: pneu escorrega. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 10,
+    "inicio_s": 27,
+    "fim_s": 30,
+    "estrutura": "virada",
+    "fala": "Até segurar um copo vira desafio, cacete.",
+    "prompt": "Animação 2D editorial vertical 9:16 de cup: cop0 foge. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 11,
+    "inicio_s": 30,
+    "fim_s": 33,
+    "estrutura": "explicação",
+    "fala": "Ele escaparia fácil entre seus dedos.",
+    "prompt": "Animação 2D editorial vertical 9:16 de cup: escapa. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 12,
+    "inicio_s": 33,
+    "fim_s": 36,
+    "estrutura": "cuidado",
+    "fala": "Mas nem tudo sairia voando para sempre.",
+    "prompt": "Animação 2D editorial vertical 9:16 de air: calma. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 13,
+    "inicio_s": 36,
+    "fim_s": 39,
+    "estrutura": "cuidado",
+    "fala": "O ar ainda frearia objetos em movimento.",
+    "prompt": "Animação 2D editorial vertical 9:16 de air: ar freia. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 14,
+    "inicio_s": 39,
+    "fim_s": 42,
+    "estrutura": "cuidado",
+    "fala": "E paredes continuariam barrando seu caminho.",
+    "prompt": "Animação 2D editorial vertical 9:16 de wall: paredes existem. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 15,
+    "inicio_s": 42,
+    "fim_s": 45,
+    "estrutura": "explicação",
+    "fala": "O problema seria controlar cada movimento.",
+    "prompt": "Animação 2D editorial vertical 9:16 de slide: sem controle. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 16,
+    "inicio_s": 45,
+    "fim_s": 48,
+    "estrutura": "explicação",
+    "fala": "Bicicletas e escadas virariam péssimas ideias.",
+    "prompt": "Animação 2D editorial vertical 9:16 de bike: má ideia. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 17,
+    "inicio_s": 48,
+    "fim_s": 51,
+    "estrutura": "explicação",
+    "fala": "Na cozinha, pratos escorregariam da mão.",
+    "prompt": "Animação 2D editorial vertical 9:16 de plate: pratos voando. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 18,
+    "inicio_s": 51,
+    "fim_s": 54,
+    "estrutura": "virada",
+    "fala": "Que beleza, né? Um caos do caralho.",
+    "prompt": "Animação 2D editorial vertical 9:16 de chaos: caos. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 19,
+    "inicio_s": 54,
+    "fim_s": 57,
+    "estrutura": "fecho",
+    "fala": "Depois de um minuto, o atrito voltaria.",
+    "prompt": "Animação 2D editorial vertical 9:16 de clock: voltou. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 20,
+    "inicio_s": 57,
+    "fim_s": 60,
+    "estrutura": "fecho",
+    "fala": "Só que tudo estaria fora do lugar.",
+    "prompt": "Animação 2D editorial vertical 9:16 de chaos: tudo bagunçado. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 21,
+    "inicio_s": 60,
+    "fim_s": 63,
+    "estrutura": "fecho",
+    "fala": "Uma força invisível segura muita coisa.",
+    "prompt": "Animação 2D editorial vertical 9:16 de surface: força invisível. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com panorâmica vertical e linhas crescentes, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 22,
+    "inicio_s": 63,
+    "fim_s": 66,
+    "estrutura": "fecho",
+    "fala": "Inclusive tua dignidade em pé, parceiro.",
+    "prompt": "Animação 2D editorial vertical 9:16 de shoe: tua dignidade. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com travelling lateral e parallax, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  },
+  {
+    "cena": 23,
+    "inicio_s": 66,
+    "fim_s": 69,
+    "estrutura": "fecho",
+    "fala": "Aguentaria sessenta segundos sem cair de bunda?",
+    "prompt": "Animação 2D editorial vertical 9:16 de question: aguentaria?. Ilustração vetorial original em papel creme, azul petróleo, verde água, amarelo e coral; contornos limpos, sombras planas, leve textura; cenário adulto em três camadas, objeto principal com zoom lento e detalhe deslizante, partículas ou setas em outra velocidade, luz dramática suave; sem foto, marca ou personagem conhecido."
+  }
+]

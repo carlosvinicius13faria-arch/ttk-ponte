@@ -1,0 +1,14 @@
+{
+  "duration_s": 69.0,
+  "width": 720,
+  "height": 1280,
+  "fps": "30/1",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "video_frames": 2070,
+  "scene_clips_with_90_frames": 23,
+  "silences_over_250ms": 0,
+  "scene_changes_detected": 23,
+  "planned_scenes": 23,
+  "caption_words": 170
+}

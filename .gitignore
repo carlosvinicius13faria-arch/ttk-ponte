@@ -4,9 +4,9 @@ vault/.obsidian/
 .env
 .env.*
 !.env.example
-# Mídia gerada e caches
-*.mp4
-*.mov
-*.wav
-*.mp3
-*.webm
+# Dependências e caches locais
+node_modules/
+.npm-cache/
+_vendor/
+__pycache__/
+*.pyc

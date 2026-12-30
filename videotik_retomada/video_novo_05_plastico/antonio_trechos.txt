@@ -1,0 +1,3 @@
+file 'C:/Users/Bruno/Documents/ChatGPT/impll/videotik_retomada/video_novo_05_plastico/antonio_trecho_1.mp3'
+file 'C:/Users/Bruno/Documents/ChatGPT/impll/videotik_retomada/video_novo_05_plastico/antonio_trecho_2.mp3'
+file 'C:/Users/Bruno/Documents/ChatGPT/impll/videotik_retomada/video_novo_05_plastico/antonio_trecho_3.mp3'

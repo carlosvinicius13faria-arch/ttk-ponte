@@ -1,0 +1,642 @@
+{
+  "items": [
+    {
+      "slug": "pimenta_capsaicina",
+      "title": "Por que pimenta queima sem esquentar?",
+      "lines": [
+        {
+        "speech": "Caralho, por que pimenta incendeia sua boca?",
+          "label": "Fogo falso",
+          "action": "Cozinha cinematográfica: mão leva uma pimenta vermelha à boca; close na reação imediata."
+        },
+        {
+        "speech": "Você morde uma pimenta e trava imediatamente.",
+          "label": "Primeira mordida",
+          "action": "Mesmo personagem morde; câmera acompanha os olhos arregalados, mantendo bancada ao fundo."
+        },
+        {
+        "speech": "Mas ela não está fervendo de verdade, calma.",
+          "label": "Sem calor real",
+          "action": "Termômetro toca a pimenta cortada na bancada e mostra temperatura ambiente."
+        },
+        {
+        "speech": "A culpada principal se chama capsaicina.",
+          "label": "Capsaicina",
+          "action": "Macro 3D da polpa e sementes da pimenta; destaque ao óleo na superfície interna."
+        },
+        {
+          "speech": "Essa molécula encosta nos nervos da língua.",
+          "label": "Contato na língua",
+          "action": "Match cut do óleo à superfície da língua em corte anatômico 3D, sem elementos soltos."
+        },
+        {
+        "speech": "Neles existe um sensor celular chamado TRPV1.",
+          "label": "Sensor TRPV1",
+          "action": "A câmera segue a membrana de uma terminação nervosa; um receptor embutido acende."
+        },
+        {
+          "speech": "Ele também detecta calor doloroso real.",
+          "label": "Calor doloroso",
+          "action": "No mesmo corte, uma fonte quente aproxima-se do receptor como comparação visual."
+        },
+        {
+        "speech": "Capsaicina dispara esse sensor sem realmente aquecer.",
+          "label": "Alarme químico",
+          "action": "A molécula da pimenta se encaixa no receptor; o termômetro ao lado permanece estável."
+        },
+        {
+        "speech": "Seu cérebro interpreta o recado: tá pegando fogo!",
+          "label": "Sinal de dor",
+          "action": "Um impulso percorre o nervo até o cérebro em visualização anatômica contínua."
+        },
+        {
+          "speech": "Suor e lágrimas chegam pra caralho.",
+          "label": "Resposta do corpo",
+          "action": "Volta à cozinha: suor na testa e olhos lacrimejando, close dramático."
+        },
+        {
+          "speech": "Você bebe água, bancando o bombeiro.",
+          "label": "Água primeiro",
+          "action": "Personagem toma água diante da mesma bancada; copo fica no quadro."
+        },
+        {
+          "speech": "Só que capsaicina mistura mal com água.",
+          "label": "Mistura ruim",
+          "action": "Macro 3D da capsaicina aderida à língua enquanto a água passa por cima."
+        },
+        {
+          "speech": "A água passa; a ardência fica, porra.",
+          "label": "Ardência persiste",
+          "action": "Personagem abaixa o copo, ainda vermelho e suando; nenhum objeto novo entra."
+        },
+        {
+          "speech": "Aí você apela para um copo de leite.",
+          "label": "Entra o leite",
+          "action": "Mão troca o copo de água por leite na mesma posição da bancada."
+        },
+        {
+          "speech": "Proteínas do leite interagem com a capsaicina.",
+          "label": "Proteínas ajudam",
+          "action": "Close científico 3D: proteínas do leite se ligam a moléculas de capsaicina na língua."
+        },
+        {
+          "speech": "Em estudos, ele alivia mais que água.",
+          "label": "Alívio medido",
+          "action": "Dois copos reais lado a lado; gráfico discreto preso à bancada mostra menor ardência com leite."
+        },
+        {
+          "speech": "Leite desnatado também funcionou nesses testes.",
+          "label": "Desnatado também",
+          "action": "Câmera revela embalagem genérica de leite desnatado junto ao copo, sem marca."
+        },
+        {
+          "speech": "Logo, gordura não explica tudo sozinha.",
+          "label": "Não só gordura",
+          "action": "Macro visual das proteínas ativas; a fração de gordura fica em segundo plano."
+        },
+        {
+          "speech": "Enquanto isso, os sensores seguem acionados.",
+          "label": "Sinal continua",
+          "action": "Retorno ao receptor TRPV1 ainda pulsando, mas com frequência decrescente."
+        },
+        {
+        "speech": "Aos poucos, o sinal nervoso diminui.",
+          "label": "Alarme baixa",
+          "action": "Pulso nervoso perde intensidade; transição de volta ao rosto do personagem."
+        },
+        {
+          "speech": "Evite esfregar os olhos após cortar pimenta.",
+          "label": "Cuidado com olhos",
+          "action": "Na bancada, mão com resíduo de pimenta para antes de tocar os olhos."
+        },
+        {
+          "speech": "Lave as mãos: o resíduo também irrita.",
+          "label": "Lave as mãos",
+          "action": "Personagem lava as mãos com água e sabão na pia da mesma cozinha."
+        },
+        {
+        "speech": "Qual pimenta já te humilhou desse jeito?",
+          "label": "Sua vez",
+          "action": "Close final da pimenta ao lado dos dois copos; personagem encara a câmera."
+        }
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8643385/",
+        "https://pubmed.ncbi.nlm.nih.gov/36510373/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146/"
+      ],
+      "post": "Pimenta esquenta mesmo ou engana seu cérebro? 🌶️ #curiosidades #ciencia #pimenta",
+      "pinned": "Qual pimenta já te fez procurar leite correndo?"
+    },
+    {
+      "slug": "gelo_flutua",
+      "title": "Por que o gelo flutua?",
+      "lines": [
+        {
+        "speech": "Porra, por que o gelo flutua no copo?",
+          "label": "Gelo teimoso",
+          "action": "Bar de cozinha cinematográfico: cubo cai em copo transparente cheio de água e sobe."
+        },
+        {
+        "speech": "Você joga o cubo; ele sobe de volta.",
+          "label": "Sobe sozinho",
+          "action": "Câmera subaquática acompanha o mesmo cubo emergindo à superfície do copo."
+        },
+        {
+          "speech": "Parece óbvio, mas é uma baita exceção.",
+          "label": "Exceção da água",
+          "action": "Plano lateral do copo; uma pequena peça metálica afunda em outro recipiente para comparação."
+        },
+        {
+          "speech": "A maioria dos sólidos fica mais densa.",
+          "label": "Sólidos afundam",
+          "action": "Close na peça metálica repousando no fundo; copo com gelo permanece ao lado."
+        },
+        {
+          "speech": "Água inventou outra regra nessa merda.",
+          "label": "Regra diferente",
+          "action": "A câmera retorna ao gelo boiando e aproxima a estrutura translúcida do cubo."
+        },
+        {
+          "speech": "No líquido, moléculas conseguem ficar próximas.",
+          "label": "Água líquida",
+          "action": "Macro 3D entra na água do copo e mostra moléculas vizinhas movendo-se próximas."
+        },
+        {
+          "speech": "Ao congelar, elas formam uma estrutura aberta.",
+          "label": "Rede cristalina",
+          "action": "As mesmas moléculas se organizam em rede cristalina com espaços internos visíveis."
+        },
+        {
+        "speech": "Essa rede cristalina ocupa bem mais espaço.",
+          "label": "Expansão",
+          "action": "Comparação 3D no mesmo volume: a rede de gelo se expande dentro de molde transparente."
+        },
+        {
+          "speech": "Mesmo peso, mais volume: densidade menor.",
+          "label": "Menor densidade",
+          "action": "Balança e recipientes transparentes mostram mesma massa com gelo ocupando maior volume."
+        },
+        {
+        "speech": "Por isso o cubo boia no copo.",
+          "label": "Resultado no copo",
+          "action": "Match cut da rede molecular ao cubo subindo no copo original."
+        },
+        {
+          "speech": "E quase todo ele fica submerso.",
+          "label": "Maior parte embaixo",
+          "action": "Corte lateral do copo destaca a porção maior do cubo sob a linha d'água."
+        },
+        {
+          "speech": "Agora amplia esse copo até virar lago.",
+          "label": "Do copo ao lago",
+          "action": "Câmera recua do copo para transição contínua a um lago invernal."
+        },
+        {
+          "speech": "No frio, a superfície perde calor primeiro.",
+          "label": "Frio na superfície",
+          "action": "Plano aéreo do lago; ar frio sopra sobre a camada superficial, sem gráficos soltos."
+        },
+        {
+          "speech": "A água perto de quatro graus afunda.",
+          "label": "Quatro graus",
+          "action": "Corte vertical do lago mostra água mais densa descendo, com marcador discreto de 4 °C."
+        },
+        {
+          "speech": "A mais fria fica acima e congela.",
+          "label": "Gelo por cima",
+          "action": "No mesmo corte, a água superficial esfria e cristaliza em uma camada de gelo."
+        },
+        {
+        "speech": "O gelo permanece flutuando na superfície, cacete.",
+          "label": "Tampa de gelo",
+          "action": "Travelling rente à superfície congelada, revelando água líquida imediatamente abaixo."
+        },
+        {
+        "speech": "Essa tampa gelada reduz troca de calor.",
+          "label": "Isolamento",
+          "action": "Corte do lago mostra ar gelado acima e fluxo de calor reduzido sob a cobertura."
+        },
+        {
+          "speech": "Lá embaixo, ainda pode haver água líquida.",
+          "label": "Água protegida",
+          "action": "Câmera mergulha lentamente sob a camada de gelo e encontra água em movimento."
+        },
+        {
+        "speech": "Peixes continuam nadando normalmente sob o gelo.",
+          "label": "Vida abaixo",
+          "action": "Cardume realista cruza a água líquida, com o gelo visível acima."
+        },
+        {
+          "speech": "Se afundasse, congelamento seria bem diferente.",
+          "label": "E se afundasse?",
+          "action": "Simulação hipotética no mesmo lago: placas de gelo descem, sem confundir com cena real."
+        },
+        {
+          "speech": "Lagos poderiam perder muito mais água líquida.",
+          "label": "Consequência gigante",
+          "action": "Corte hipotético mostra a coluna de água encolhendo conforme o gelo afunda."
+        },
+        {
+          "speech": "Então seu drinque revela uma proteção gigante.",
+          "label": "Copo e lago",
+          "action": "Match cut do lago ao mesmo copo; o cubo flutua diante de janela para o inverno."
+        },
+        {
+        "speech": "Vai olhar o próximo cubo de outro jeito?",
+          "label": "Olha de novo",
+          "action": "Close final no cubo emergindo; câmera segura na linha d'água para pergunta."
+        }
+      ],
+      "sources": [
+        "https://www.usgs.gov/water-science-school/science/water-density",
+        "https://assets.science.nasa.gov/content/dam/science/esd/eo/eokids/wp-content/uploads/sites/6/2020/03/25_Sea-Ice_508.pdf"
+      ],
+      "post": "Um cubo de gelo explica por que lagos não congelam do fundo pra cima. 🧊 #curiosidades #ciencia #agua",
+      "pinned": "Você já tinha pensado que o gelo protege a água de baixo?"
+    },
+    {
+      "slug": "polvo_tres_coracoes",
+      "title": "Por que o polvo tem três corações?",
+      "lines": [
+        {
+        "speech": "Caralho, esse polvo tem três corações funcionando juntos.",
+          "label": "Três corações",
+          "action": "Plano subaquático premium: polvo atravessa rochedo; sua silhueta ganha corte anatômico discreto."
+        },
+        {
+          "speech": "Você vê oito braços; o segredo está dentro.",
+          "label": "Segredo interno",
+          "action": "A câmera segue um braço até o corpo e revela órgãos em transparência 3D."
+        },
+        {
+        "speech": "No mar, o oxigênio vem dissolvido na água.",
+          "label": "Oxigênio na água",
+          "action": "Partículas de oxigênio acompanham água entrando pelo manto do mesmo polvo."
+        },
+        {
+          "speech": "A água passa pelas brânquias do animal.",
+          "label": "Brânquias",
+          "action": "Corte anatômico mostra fluxo de água atravessando as duas brânquias."
+        },
+        {
+        "speech": "Mas o sangue precisa chegar ali primeiro.",
+          "label": "Sangue em trânsito",
+          "action": "A câmera segue vasos que levam sangue escuro em direção às brânquias."
+        },
+        {
+          "speech": "Dois corações laterais empurram sangue para brânquias.",
+          "label": "Dois bombeiros",
+          "action": "Os dois corações branquiais se contraem ao lado das brânquias, sincronizados com o fluxo."
+        },
+        {
+        "speech": "Ali, ele recebe oxigênio dissolvido da água.",
+          "label": "Troca gasosa",
+          "action": "Macro 3D da troca de oxigênio entre água e sangue dentro da brânquia."
+        },
+        {
+          "speech": "Depois, volta para um terceiro coração.",
+          "label": "Coração central",
+          "action": "A câmera segue o sangue oxigenado ao coração sistêmico no centro do corpo."
+        },
+        {
+          "speech": "Esse coração manda sangue pelo corpo inteiro.",
+          "label": "Distribuição",
+          "action": "O coração central bombeia para vasos que se ramificam pelo corpo."
+        },
+        {
+          "speech": "Inclusive para braços que caçam e exploram.",
+          "label": "Braços ativos",
+          "action": "Volta ao exterior: braço pega concha no rochedo, com pulso discreto no vaso interno."
+        },
+        {
+        "speech": "Não são três corações reservas, porra.",
+          "label": "Funções diferentes",
+          "action": "Corte anatômico mostra duas bombas ligadas às brânquias e uma ao corpo."
+        },
+        {
+          "speech": "É uma equipe com tarefas diferentes.",
+          "label": "Circuito completo",
+          "action": "Travelling percorre o circuito inteiro: corações laterais, brânquias, coração central, braços."
+        },
+        {
+          "speech": "E a cor do sangue surpreende.",
+          "label": "Sangue azul",
+          "action": "Câmera aproxima um vaso interno; o sangue oxigenado aparece azul."
+        },
+        {
+        "speech": "O sangue do polvo é azul mesmo.",
+          "label": "Azul de verdade",
+          "action": "No mesmo vaso, iluminação revela o tom azul sem efeito fantasia."
+        },
+        {
+        "speech": "A molécula transportadora se chama hemocianina, olha só.",
+          "label": "Hemocianina",
+          "action": "Macro 3D dentro do vaso mostra moléculas de hemocianina carregando oxigênio."
+        },
+        {
+          "speech": "Ela usa cobre para carregar oxigênio.",
+          "label": "Cobre",
+          "action": "Modelo molecular destaca um centro de cobre ligando oxigênio."
+        },
+        {
+          "speech": "Nosso sangue usa hemoglobina, ligada ao ferro.",
+          "label": "Comparação humana",
+          "action": "Painel científico dividido compara vaso do polvo ao vaso humano, com cobre e ferro destacados."
+        },
+        {
+          "speech": "Daí a diferença de cor, cacete.",
+          "label": "Cores diferentes",
+          "action": "Painel mostra sangue azul do polvo ao lado de sangue vermelho humano."
+        },
+        {
+        "speech": "Tudo acontece num circuito fechado, contínuo e ativo.",
+          "label": "Circuito fechado",
+          "action": "A câmera fecha o painel e retorna ao fluxo contínuo nos vasos do polvo."
+        },
+        {
+          "speech": "Brânquias captam, corações bombeiam, braços trabalham.",
+          "label": "Trabalho em equipe",
+          "action": "Montagem em três movimentos conectados: brânquia, coração, braço agarrando a concha."
+        },
+        {
+          "speech": "Sem essa circulação, movimento perderia combustível.",
+          "label": "Oxigênio move",
+          "action": "Ação do braço acompanha fluxo de oxigênio no vaso em visualização integrada."
+        },
+        {
+          "speech": "Parece exagero, mas cada coração tem função.",
+          "label": "Cada coração importa",
+          "action": "Corte anatômico destaca as três contrações em sequência, no mesmo animal."
+        },
+        {
+        "speech": "Você confiaria seu cardio nesse maluco marinho?",
+          "label": "Sua opinião",
+          "action": "Polvo solta a concha e encara a câmera; mar e rochedo permanecem consistentes."
+        }
+      ],
+      "sources": [
+        "https://ocean.si.edu/ocean-life/invertebrates/octopuses-squids-and-relatives",
+        "https://insider.si.edu/2016/03/ghost-octopod-shows-little-know-deep-sea-life/",
+        "https://gab.wallawalla.edu/~kirt.onthank/can-octopuses-breathe-air.html"
+      ],
+      "post": "Três corações, sangue azul e um polvo trabalhando sem parar. 🐙 #curiosidades #ciencia #polvo",
+      "pinned": "Qual detalhe do polvo te surpreendeu mais?"
+    },
+    {
+      "slug": "banana_radioativa",
+      "title": "Sua banana é radioativa?",
+      "lines": [
+        {
+        "speech": "Caralho, a sua banana é levemente radioativa.",
+          "label": "Banana radioativa",
+          "action": "Cozinha premium em 3D: mão descasca banana sobre mesa; foco cinematográfico na fruta."
+        },
+        {
+          "speech": "Calma, não jogue o café da manhã fora.",
+          "label": "Sem pânico",
+          "action": "Personagem segura a banana, hesita e olha para o prato ainda na mesa."
+        },
+        {
+        "speech": "A fruta absorve potássio do solo enquanto cresce.",
+          "label": "Potássio natural",
+          "action": "Transição da banana à bananeira: raízes puxam nutrientes do solo em corte 3D."
+        },
+        {
+          "speech": "Parte desse potássio é um isótopo especial.",
+          "label": "Isótopo",
+          "action": "A câmera acompanha átomos de potássio da raiz até o fruto."
+        },
+        {
+        "speech": "O nome dele é potássio quarenta, ou K-40.",
+          "label": "Potássio 40",
+          "action": "Um átomo destacado dentro da banana recebe rótulo simples K-40."
+        },
+        {
+          "speech": "Uma fração pequena desse isótopo decai.",
+          "label": "Decaimento",
+          "action": "Macro científico mostra um único núcleo K-40 decaindo entre muitos estáveis."
+        },
+        {
+          "speech": "Ao decair, libera radiação natural.",
+          "label": "Radiação natural",
+          "action": "Emissão pequena sai do núcleo no mesmo close molecular, sem brilho alarmista."
+        },
+        {
+        "speech": "Por isso a banana também entra na conta.",
+          "label": "A conta",
+          "action": "A câmera recua ao fruto, conectando o átomo microscópico à banana real."
+        },
+        {
+          "speech": "Só que a dose é minúscula, porra.",
+          "label": "Dose minúscula",
+          "action": "Régua de dose discreta sobre a mesa mostra marcador quase no zero."
+        },
+        {
+          "speech": "A EPA estima apenas 0,1 microsievert.",
+          "label": "Dose estimada",
+          "action": "Close na régua: 0,1 µSv por banana, com fonte EPA em tipografia pequena."
+        },
+        {
+        "speech": "É uma dose realmente pequena pra caralho.",
+          "label": "Escala real",
+          "action": "A régua amplia visualmente para revelar como a marca é pequena na escala diária."
+        },
+        {
+        "speech": "Você recebe radiação natural todos os dias.",
+          "label": "Todo dia",
+          "action": "Personagem abre a janela; luz natural entra, régua permanece sobreposta à cena."
+        },
+        {
+          "speech": "Ela também vem do solo e do ar.",
+          "label": "Ambiente",
+          "action": "Corte 3D da casa mostra solo abaixo e ar ao redor, com partículas discretas."
+        },
+        {
+          "speech": "Outros alimentos carregam traços radioativos naturais.",
+          "label": "Outros alimentos",
+          "action": "Câmera percorre a mesa até outros alimentos comuns, mantendo banana em primeiro plano."
+        },
+        {
+          "speech": "Castanha-do-pará é outro exemplo famoso.",
+          "label": "Outra fonte",
+          "action": "Mão coloca castanhas-do-pará ao lado da banana, sem símbolo de perigo."
+        },
+        {
+        "speech": "Então sua banana não virou lixo nuclear.",
+          "label": "Sem lixo nuclear",
+          "action": "O personagem descarta um desenho exagerado de tambor nuclear, retornando à fruta real."
+        },
+        {
+          "speech": "Nem seu corpo começa a brilhar.",
+          "label": "Sem superpoder",
+          "action": "Personagem morde a banana; luz ambiente normal, sem efeito fluorescente."
+        },
+        {
+          "speech": "Isso não significa que ela foi irradiada.",
+          "label": "Natural, não irradiada",
+          "action": "A câmera volta à bananeira e mostra K-40 natural já presente durante o crescimento."
+        },
+        {
+          "speech": "A EPA diz que comer banana é seguro.",
+          "label": "Pode comer",
+          "action": "Na mesa, personagem termina a mordida, com gráfico de risco muito baixo."
+        },
+        {
+        "speech": "O risco radiológico dessa dose é muito pequeno.",
+          "label": "Risco mínimo",
+          "action": "Barra de risco encolhe sobre a mesma régua de dose, sem alarmes."
+        },
+        {
+          "speech": "O potássio continua sendo nutriente importante.",
+          "label": "Nutriente",
+          "action": "Corte do corpo mostra potássio seguindo o alimento, sem sugerir efeito instantâneo."
+        },
+        {
+          "speech": "A piada é maior que a radiação.",
+          "label": "Piada maior",
+          "action": "Volta à mesa; desenho cômico de capa de chumbo aparece num quadrinho e some."
+        },
+        {
+        "speech": "Vai descascar agora ou chamar a defesa civil?",
+          "label": "Escolhe aí",
+          "action": "Close final da banana descascada; personagem aponta para ela e para a câmera."
+        }
+      ],
+      "sources": [
+        "https://www.epa.gov/radtown/natural-radioactivity-food"
+      ],
+      "post": "Sua banana tem K-40. A dose é minúscula e ela continua no café da manhã. 🍌 #curiosidades #ciencia #banana",
+      "pinned": "Você sabia que outros alimentos também têm radioatividade natural?"
+    },
+    {
+      "slug": "dioneia",
+      "title": "Como a dioneia captura insetos?",
+      "lines": [
+        {
+        "speech": "Caralho, essa pequena planta fecha uma armadilha viva.",
+          "label": "Armadilha viva",
+          "action": "Macro cinematográfico em brejo úmido: dioneia aberta recebe uma mosca."
+        },
+        {
+        "speech": "Parece uma boca, mas aquilo é folha.",
+          "label": "Folha modificada",
+          "action": "Travelling lateral mostra a armadilha ligada ao caule e às outras folhas."
+        },
+        {
+          "speech": "A dioneia cresce em brejos pobres em nutrientes.",
+          "label": "Solo pobre",
+          "action": "Corte 3D do mesmo brejo mostra raízes num solo úmido e pouco nutritivo."
+        },
+        {
+        "speech": "Ela ainda faz fotossíntese com luz solar normalmente.",
+          "label": "Luz do Sol",
+          "action": "Luz solar ilumina as folhas verdes; cena mantém a planta enraizada."
+        },
+        {
+        "speech": "Insetos entram como suplemento nutricional, não almoço obrigatório.",
+          "label": "Nutrientes extras",
+          "action": "Mosca pousa na folha enquanto visual discreto mostra nutrientes chegando ao tecido."
+        },
+        {
+        "speech": "A folha aberta oferece néctar doce ao visitante.",
+          "label": "Néctar atrai",
+          "action": "Macro da borda brilhante da mesma armadilha, com gota de néctar."
+        },
+        {
+          "speech": "Uma mosca pousa e caminha para dentro.",
+          "label": "Mosca entra",
+          "action": "Câmera acompanha as patas da mosca sobre a superfície interna da folha."
+        },
+        {
+        "speech": "Lá dentro existem pelinhos bem sensíveis ao toque.",
+          "label": "Pelos sensores",
+          "action": "Foco extremo nos pelos gatilho diante das patas da mosca."
+        },
+        {
+        "speech": "Um único toque sozinho geralmente não basta.",
+          "label": "Primeiro toque",
+          "action": "Uma pata encosta em um pelo; a armadilha permanece aberta."
+        },
+        {
+        "speech": "Toques rápidos adicionais disparam o fechamento da armadilha.",
+          "label": "Segundo toque",
+          "action": "A mosca toca novamente; impulso elétrico percorre o tecido da folha."
+        },
+        {
+          "speech": "As duas metades se juntam depressa.",
+          "label": "Fechou!",
+          "action": "Câmera lenta curta mostra as duas metades da folha fechando sobre a mosca."
+        },
+        {
+          "speech": "A mosca tenta sair pelos vãos.",
+          "label": "Tentativa de fuga",
+          "action": "Close nos vãos da armadilha recém-fechada; a mosca se move lá dentro."
+        },
+        {
+          "speech": "Se escapou, a armadilha reabre depois.",
+          "label": "Falsa captura",
+          "action": "Breve ramificação hipotética: mosca pequena escapa e folha reabre em passagem de tempo."
+        },
+        {
+          "speech": "Se ficou, a folha sela melhor.",
+          "label": "Captura real",
+          "action": "Volta ao caso principal: mosca presa se debate e folha aperta a vedação."
+        },
+        {
+          "speech": "Aí libera enzimas digestivas sobre o inseto.",
+          "label": "Enzimas",
+          "action": "Corte macro mostra fluido digestivo se espalhando dentro da armadilha fechada."
+        },
+        {
+        "speech": "A digestão pode levar vários dias inteiros.",
+          "label": "Dias de digestão",
+          "action": "Passagem de dias com mudanças de luz sobre a mesma dioneia, sem saltar de ambiente."
+        },
+        {
+          "speech": "Nutrientes passam para a planta, cacete.",
+          "label": "Absorção",
+          "action": "Macro do tecido da folha absorvendo nutrientes do inseto digerido."
+        },
+        {
+          "speech": "O esqueleto externo pode ficar ali.",
+          "label": "Restos da mosca",
+          "action": "Armadilha abre parcialmente; exoesqueleto seco aparece no interior."
+        },
+        {
+          "speech": "Depois, a armadilha abre novamente.",
+          "label": "Reabertura",
+          "action": "A mesma folha se abre por completo em passagem de tempo."
+        },
+        {
+        "speech": "Mas ela não repete esse truque infinitamente.",
+          "label": "Limite de ciclos",
+          "action": "Marcas discretas de ciclos aparecem presas à folha, indicando uso limitado."
+        },
+        {
+          "speech": "Cada folha fecha só algumas vezes.",
+          "label": "Poucas chances",
+          "action": "Plano revela uma folha velha e outra nova crescendo na mesma planta."
+        },
+        {
+          "speech": "Então pare de cutucar, porra.",
+          "label": "Não cutuque",
+          "action": "Dedo se aproxima, mas para antes de tocar os pelos da armadilha."
+        },
+        {
+          "speech": "Você pisaria perto dessa caçadora minúscula?",
+          "label": "Caçadora minúscula",
+          "action": "Câmera recua do macro para revelar o tamanho real da planta no brejo."
+        }
+      ],
+      "sources": [
+        "https://www.botanicgardens.org/blog/hungry-hungry-houseplants",
+        "https://www.kew.org/plants/venus-flytrap",
+        "https://www.fws.gov/species/venus-fly-trap-dionaea-muscipula",
+        "https://ib.berkeley.edu/labs/martin/papers/Davis2019AmNat.pdf"
+      ],
+      "post": "A dioneia não tem boca: a armadilha é uma folha com sensores. 🌱 #curiosidades #ciencia #plantacarnivora",
+      "pinned": "Você teria coragem de deixar uma mosca pousar nela?"
+    }
+  ]
+}
