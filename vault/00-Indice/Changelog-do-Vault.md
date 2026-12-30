@@ -24,3 +24,5 @@ fonte: git
 - Publicada a proposta de contrato técnico em [[Especificacao-Tecnica-MVP]], considerando o Vault e a Operação IA do GaaS. Implantação e testes permanecem pendentes.
 
 - Primeira implementação do MVP: migrations Supabase aplicadas, CLI operacional, painel React e testes de base. Evidências e pendências em [[Estado-MVP-Operacao-IA]].
+
+- Preparada hospedagem GitHub Pages e ampliado o teste de homologação SQL em [[Estado-MVP-Operacao-IA]]. A ativação de Pages e o primeiro login ainda dependem do Owner.

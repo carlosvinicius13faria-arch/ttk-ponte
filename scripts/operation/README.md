@@ -45,3 +45,13 @@ Renove antes do prazo de 15 minutos (sugerido a cada 5 minutos) e atualize a rev
 - `release`: disponibiliza o vídeo para retomada; preserve o último checkpoint.
 
 Em conflito, leia o estado novamente. Uma reserva expirada bloqueia a escrita e outro executor pode assumir. Uploads grandes podem exigir estratégia de upload resumível e Storage com limites adequados.
+
+## Homologação
+
+Use o painel com sua identidade Owner e dois executores autorizados em computadores/sessões distintas. Crie um lote de teste, homologue modelo e missão, reserve o vídeo, registre checkpoint, interrompa a sessão, retome após expiração, baixe o artefato, entregue e aprove a versão final. Use um vídeo sintético curto e registro de publicação de teste explicitamente identificado, sem publicar conteúdo externo nem consumir orçamento real.
+
+O teste SQL `supabase/tests/operation_homologation.sql` usa registros sintéticos em transação revertida para verificar os contratos; não substitui login real, transferência de bytes ou concorrência entre máquinas.
+
+## GitHub Pages
+
+Workflow `.github/workflows/deploy.yml` compila e publica `dist` a partir da main. O administrador do repositório deve habilitar Pages com fonte GitHub Actions. Repositório privado requer plano compatível. A URL prevista é https://carlosvinicius13faria-arch.github.io/ttk-ponte/; só será considerada publicada após deploy confirmado. Autorize essa URL no Supabase Auth antes do teste de login hospedado.
