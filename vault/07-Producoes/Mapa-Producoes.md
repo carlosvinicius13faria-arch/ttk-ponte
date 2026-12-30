@@ -12,6 +12,9 @@ fonte: estrutura-inicial
 
 Consulte [[Requisitos-de-Producao]]; registre cada entrega com [[Template-Producao]].
 
+- [[Video-Mestre-Karinaa]] — referência visual aprovada para o lote de 50 episódios.
+- [[Karinaa-Identidade-Visual]] — rosto e características da protagonista.
+
 Adicione aqui links para as notas novas desta área.
 
 ## Lote VD3 | dez vídeos de 70 segundos

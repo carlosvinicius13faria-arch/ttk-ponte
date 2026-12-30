@@ -12,6 +12,7 @@ fonte: git
 
 ## 2026-12-30
 
+- Owner aprovou o teste v7 de Karinaa como padrão visual. MP4 e nota de Vídeo Mestre registrados no TTK Ponte; publicação não autorizada. Iniciada pré-produção de 50 histórias para público acima de 35 anos, alternando memórias dos anos 80/90 e curiosidades de casa.
 - Owner pediu integração mais fluida da Karinaa ao fundo: movimento conjunto, contato com o cenário e continuidade entre cenas. Regra acrescentada ao Prompt Mestre; teste posterior permanece sujeito a revisão.
 - Owner reforçou que a Karinaa precisa ter mais presença: protagonista na maior parte do tempo de tela e na maioria das cenas, sempre sem esconder o assunto.
 - Owner especificou que os gestos únicos da Karinaa também devem corresponder ao contexto e à narração de cada cena.
