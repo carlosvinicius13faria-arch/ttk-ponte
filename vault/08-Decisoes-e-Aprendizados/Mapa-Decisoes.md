@@ -13,3 +13,7 @@ fonte: estrutura-inicial
 Registre decisões, motivos, evidências e revisões usando [[Template-Decisao]].
 
 Adicione aqui links para as notas novas desta área.
+
+## Decisões aprovadas
+
+- [[Decisoes-Operacao-Audiovisual]]

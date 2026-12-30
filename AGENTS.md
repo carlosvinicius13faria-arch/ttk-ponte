@@ -25,3 +25,11 @@ Trabalhe em português do Brasil, como colega responsável por ajudar a equipe a
 - Em retomadas, informe o estado real e use as notas para continuar sem repetir experimentos desnecessariamente.
 
 Convenções detalhadas: `vault/01-Metodologia/Convencoes-do-Vault.md`.
+
+## Contrato de operação IA
+
+- Leia `vault/08-Decisoes-e-Aprendizados/Decisoes-Operacao-Audiovisual.md` e `vault/01-Metodologia/Especificacao-Tecnica-MVP.md`.
+- Quando a integração estiver disponível, leia a missão homologada e reserve o vídeo centralmente antes de executar. Renove a reserva, registre checkpoints/artefatos/custos, releia após conflito e suspenda a escrita ao perder a reserva.
+- Execute dentro do escopo homologado; mudanças de escopo requerem nova homologação. Respeite orçamento mensal e por lote. Somente o Owner homologa prompts, padrões, propostas de temas/lotes e publicação da versão final.
+- Registre tentativas e erros no histórico da missão e aprendizados reutilizáveis autonomamente no Vault. Proponha mudanças de padrões em notas revisáveis com evidências de origem.
+- Codex e Claude Code recebem prompts preenchidos e homologados no sistema; o painel monitora e formaliza aprovações.

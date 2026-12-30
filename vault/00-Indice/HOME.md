@@ -26,3 +26,8 @@ fonte: estrutura-inicial
 ## Registro de trabalho
 
 Use os templates em 99-Templates. Abra o cofre pelo Obsidian e adicione links aos mapas conforme surgirem novas notas.
+
+## Planejamento da operação distribuída
+
+- [[Decisoes-Operacao-Audiovisual]]
+- [[Especificacao-Tecnica-MVP]]
